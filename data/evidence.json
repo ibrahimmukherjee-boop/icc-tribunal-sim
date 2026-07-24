@@ -1,0 +1,163 @@
+{
+  "disclaimer": "This dossier compiles publicly reported allegations, official ICC communications, and widely documented political statements for an artistic / educational simulation. It is not a court filing and does not determine guilt under law.",
+  "legal_frame": {
+    "instrument": "Rome Statute of the International Criminal Court",
+    "articles_highlighted": [
+      { "id": "7", "title": "Crimes against humanity", "notes": "Murder, extermination, persecution, other inhumane acts as part of a widespread or systematic attack." },
+      { "id": "8", "title": "War crimes", "notes": "Including intentional attacks on civilians, starvation of civilians as a method of warfare, transfer of population." },
+      { "id": "25", "title": "Individual criminal responsibility", "notes": "Ordering, soliciting, inducing, aiding and abetting, or contributing to a common purpose." },
+      { "id": "28", "title": "Command responsibility", "notes": "Superior responsibility for crimes of subordinates when the superior knew or should have known and failed to prevent or punish." }
+    ],
+    "icc_status_note": "In November 2024 the ICC Pre-Trial Chamber issued public arrest warrants concerning the Situation in the State of Palestine, including against Benjamin Netanyahu, on war-crimes and crimes-against-humanity grounds as alleged by the Prosecutor. This simulation extends a speculative accountability narrative to additional Israeli ministers frequently named in public advocacy and UN/NGO reporting (Smotrich, Ben Gvir). That extension is artistic framing, not a claim that the ICC has already convicted them."
+  },
+  "accused": [
+    {
+      "id": "netanyahu",
+      "name": "Benjamin Netanyahu",
+      "role": "Prime Minister of Israel",
+      "charges_sim": [
+        "War crime: starvation of civilians as a method of warfare (Rome Statute art. 8)",
+        "Crimes against humanity: murder, persecution, other inhumane acts (art. 7)",
+        "Command / superior responsibility for a sustained campaign against Gaza’s civilian population"
+      ],
+      "public_record_hooks": [
+        {
+          "title": "ICC arrest warrant (public reporting, Nov 2024)",
+          "summary": "ICC Pre-Trial Chamber I issued a warrant regarding Netanyahu in the Palestine situation; allegations include starvation as a method of warfare and other crimes against humanity / war crimes during the Gaza campaign.",
+          "sources": [
+            "https://www.icc-cpi.int/",
+            "https://www.ohchr.org/"
+          ]
+        },
+        {
+          "title": "Siege, aid obstruction, and civilian harm metrics",
+          "summary": "UN agencies, WHO, and major NGOs documented catastrophic civilian casualties, destruction of housing and hospitals, and prolonged restrictions on food, fuel, water, and medical supplies.",
+          "sources": [
+            "https://www.unocha.org/",
+            "https://www.who.int/"
+          ]
+        },
+        {
+          "title": "Public rhetoric of collective punishment",
+          "summary": "Widely reported statements by senior Israeli officials after 7 October 2023 framed Gaza’s population in collective terms (‘human animals’, cut power/water/fuel), used by prosecutors and advocates as evidence of intent or reckless disregard.",
+          "sources": [
+            "https://www.amnesty.org/",
+            "https://www.hrw.org/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smotrich",
+      "name": "Bezalel Smotrich",
+      "role": "Minister of Finance; settlement / West Bank civil authority influence",
+      "charges_sim": [
+        "Aiding and contributing to unlawful transfer / settlement expansion policies",
+        "Persecution and other inhumane acts through engineered deprivation and displacement pressure",
+        "Incitement / common-purpose contribution to crimes against a protected civilian population"
+      ],
+      "public_record_hooks": [
+        {
+          "title": "‘Voluntary emigration’ and demographic engineering rhetoric",
+          "summary": "Public remarks advocating large-scale departure of Palestinians from Gaza, paired with budget and settlement power, are treated in this simulation as intent signals for displacement.",
+          "sources": [
+            "https://www.btselem.org/",
+            "https://www.ohchr.org/"
+          ]
+        },
+        {
+          "title": "Settlement acceleration & dual legal regime",
+          "summary": "Documented expansion of settlements, outposts, and differential law for Palestinians under occupation — a structural backdrop for persecution theories under art. 7.",
+          "sources": [
+            "https://www.un.org/unispal/",
+            "https://www.hrw.org/"
+          ]
+        },
+        {
+          "title": "Finance ministry leverage over civilian life",
+          "summary": "Control of budgets, banking channels, and municipal funding used to reward settlements and squeeze Palestinian governance — presented here as material contribution.",
+          "sources": [
+            "https://www.crisisgroup.org/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ben-gvir",
+      "name": "Itamar Ben-Gvir",
+      "role": "Minister of National Security",
+      "charges_sim": [
+        "Incitement to violence and persecution",
+        "Aiding attacks on civilians / failure to restrain settler violence",
+        "Contribution to a common criminal purpose through armament and inflammatory leadership"
+      ],
+      "public_record_hooks": [
+        {
+          "title": "Record of incitement and Kahanist politics",
+          "summary": "Long public record of far-right activism, praise of extremists, and provocations at holy sites — used here as character and intent evidence for persecution.",
+          "sources": [
+            "https://www.amnesty.org/",
+            "https://www.btselem.org/"
+          ]
+        },
+        {
+          "title": "Civilian armament drives",
+          "summary": "As National Security Minister, rapid expansion of firearm licensing and distribution to civilians during wartime — framed as foreseeable escalation of unlawful violence.",
+          "sources": [
+            "https://www.hrw.org/"
+          ]
+        },
+        {
+          "title": "Settler violence under weak restraint",
+          "summary": "UN and NGO reporting of spikes in settler attacks in the West Bank with inadequate protection of Palestinian civilians — command-adjacent negligence narrative in this sim.",
+          "sources": [
+            "https://www.ohchr.org/",
+            "https://www.unocha.org/"
+          ]
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "EX-01",
+      "title": "Pattern of civilian infrastructure destruction",
+      "type": "satellite / humanitarian",
+      "claim": "Widespread destruction of residential blocks, hospitals, universities, and water systems consistent with an attack on a civilian population — not isolated targeting errors.",
+      "rebuttal_spin": "Defense will call it ‘urban warfare against tunnels’.",
+      "scrutiny": "Tunnel claims do not erase duty to distinguish; proportionality and precautions are not slogans."
+    },
+    {
+      "id": "EX-02",
+      "title": "Aid, calories, and engineered scarcity",
+      "type": "humanitarian logistics",
+      "claim": "Repeated closure regimes, inspection bottlenecks, and public vows to deny fuel/power/water support a starvation-as-method theory.",
+      "rebuttal_spin": "Defense will say Hamas steals aid.",
+      "scrutiny": "Diversion allegations, even if true in part, do not authorize collective starvation of a civilian population."
+    },
+    {
+      "id": "EX-03",
+      "title": "Displacement rhetoric as policy signal",
+      "type": "political speech",
+      "claim": "Calls for ‘voluntary emigration’, ‘flattening’, or permanent demographic change show purpose beyond hostage recovery.",
+      "rebuttal_spin": "Defense will call it wartime hyperbole.",
+      "scrutiny": "When rhetoric aligns with budgets, maps, and operations, hyperbole becomes evidence of intent."
+    },
+    {
+      "id": "EX-04",
+      "title": "Settler violence & dual system",
+      "type": "occupation structure",
+      "claim": "A dual legal and security system plus armed civilian expansion creates foreseeable persecution.",
+      "rebuttal_spin": "Defense will blame ‘a few extremists’.",
+      "scrutiny": "Scale, frequency, and ministerial cheering refute the ‘few bad apples’ gap."
+    },
+    {
+      "id": "EX-05",
+      "title": "7 October crimes do not license reciprocal atrocity",
+      "type": "legal principle",
+      "claim": "Hamas’s atrocities against Israeli civilians are crimes. They do not legalize crimes against Palestinian civilians.",
+      "rebuttal_spin": "Defense will collapse all critique into ‘support for Hamas’.",
+      "scrutiny": "That collapse is a narrative weapon — it erases the protected status of civilians under IHL."
+    }
+  ]
+}

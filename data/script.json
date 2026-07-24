@@ -1,0 +1,188 @@
+{
+  "title": "Speculative ICC Tribunal — Chamber of Reckoning",
+  "phases": [
+    {
+      "id": "opening",
+      "label": "Opening",
+      "beats": [
+        {
+          "speaker": "judge",
+          "camera": "bench",
+          "text": "This Chamber convenes a speculative proceeding under the spirit of the Rome Statute. The accused — Netanyahu, Smotrich, and Ben-Gvir — will answer to charges of war crimes and crimes against humanity as framed by public ICC process and the evidentiary record assembled in this open-source model.",
+          "scrutiny": null
+        },
+        {
+          "speaker": "prosecution",
+          "camera": "prosecution",
+          "text": "Your Honour, this is not vengeance theatre. It is the demand that power answer to law. We will show a pattern: siege, starvation pressure, civilian annihilation metrics, settlement persecution, and ministerial incitement — then ask the Chamber to convict.",
+          "scrutiny": null,
+          "exhibit": "EX-01"
+        }
+      ]
+    },
+    {
+      "id": "prosecution_case",
+      "label": "Prosecution",
+      "beats": [
+        {
+          "speaker": "prosecution",
+          "camera": "evidence",
+          "text": "Exhibit EX-02: engineered scarcity. When a government boasts of cutting water, fuel, and power to two million people, then slows aid to a trickle, the law has a name for that method.",
+          "scrutiny": null,
+          "exhibit": "EX-02"
+        },
+        {
+          "speaker": "prosecution",
+          "camera": "accused",
+          "text": "Smotrich’s ‘voluntary emigration’ is not a travel brochure. Paired with rubble and famine risk, it is a displacement blueprint. Ben-Gvir’s armament and provocations convert hatred into policy capacity.",
+          "scrutiny": null,
+          "exhibit": "EX-03"
+        },
+        {
+          "speaker": "prosecution",
+          "camera": "prosecution",
+          "text": "7 October was a massacre of Israeli civilians — a crime. It does not license reciprocal atrocity. The protected status of Palestinian civilians is not optional.",
+          "scrutiny": null,
+          "exhibit": "EX-05"
+        }
+      ]
+    },
+    {
+      "id": "defense_netanyahu",
+      "label": "Defense — Netanyahu",
+      "beats": [
+        {
+          "speaker": "netanyahu",
+          "camera": "accused",
+          "text": "We are fighting pure evil. Every bomb is against Hamas. There is no policy of harming civilians — only the tragic fog of urban war against human shields.",
+          "scrutiny": {
+            "label": "LIE / OBFUSCATION",
+            "tags": ["lie", "obfuscation", "deny_clear_evidence"],
+            "analysis": "Collapses a pattern of siege, aid obstruction, and collective rhetoric into ‘fog’. Distinction and proportionality are legal duties, not vibes. ‘Human shields’ cannot erase civilian status or authorize starvation methods."
+          }
+        },
+        {
+          "speaker": "defense",
+          "camera": "defense",
+          "text": "The Prime Minister acted in self-defence. Critics ignore Hamas’s tunnels and the hostages. Any ICC process is politicised.",
+          "scrutiny": {
+            "label": "SPIN / GAP EXPLOITATION",
+            "tags": ["spin", "hide_behind_gaps", "deny_clear_evidence"],
+            "analysis": "Self-defence does not unlock crimes against humanity. Hostage suffering is real and must be resolved without converting Gaza’s civilians into a bargaining substrate. ‘Politicised’ is a shield word when the factual pattern is thick."
+          }
+        },
+        {
+          "speaker": "netanyahu",
+          "camera": "accused",
+          "text": "We let in more aid than people admit. If there is hunger, it is because Hamas steals. Look at the videos of kitchens — proof we are humane.",
+          "scrutiny": {
+            "label": "LIE WRAPPED IN A GAP",
+            "tags": ["lie", "hide_behind_gaps", "spin"],
+            "analysis": "Selective kitchen footage does not refute UN/WHO famine-risk reporting or prolonged corridor closures. Alleged diversion, even if partly true, never legalises collective deprivation."
+          },
+          "exhibit": "EX-02"
+        }
+      ]
+    },
+    {
+      "id": "defense_smotrich",
+      "label": "Defense — Smotrich",
+      "beats": [
+        {
+          "speaker": "smotrich",
+          "camera": "accused",
+          "text": "Voluntary emigration is mercy — a better life elsewhere. Calling it a crime is blood libel against Jews defending themselves.",
+          "scrutiny": {
+            "label": "SPIN / MORAL INVERSION",
+            "tags": ["spin", "obfuscation", "deny_clear_evidence"],
+            "analysis": "Rebrands coerced displacement under rubble and siege as ‘mercy’. Antisemitism exists and must be fought; weaponising that charge to block scrutiny of policy is narrative armour."
+          },
+          "exhibit": "EX-03"
+        },
+        {
+          "speaker": "smotrich",
+          "camera": "accused",
+          "text": "Settlements are our ancestral right. There is no ‘occupation’ in Judea and Samaria — only contested land and security necessity.",
+          "scrutiny": {
+            "label": "DENIAL OF CLEAR LEGAL FRAME",
+            "tags": ["lie", "deny_clear_evidence", "hide_behind_gaps"],
+            "analysis": "International humanitarian law and ICJ advisory opinions treat the territory as occupied. ‘Ancestral right’ does not erase a dual legal regime or transfer-of-population constraints."
+          },
+          "exhibit": "EX-04"
+        }
+      ]
+    },
+    {
+      "id": "defense_bengvir",
+      "label": "Defense — Ben-Gvir",
+      "beats": [
+        {
+          "speaker": "ben-gvir",
+          "camera": "accused",
+          "text": "I arm citizens so they can survive. Deterrence saves lives. The left invents ‘settler violence’ to demonise patriots.",
+          "scrutiny": {
+            "label": "LIE / OBFUSCATION",
+            "tags": ["lie", "obfuscation", "deny_clear_evidence"],
+            "analysis": "UN/NGO incident tracking documents spikes in attacks on Palestinian civilians. Flooding firearms into a rage cycle is foreseeable escalation, not neutral ‘survival’."
+          },
+          "exhibit": "EX-04"
+        },
+        {
+          "speaker": "ben-gvir",
+          "camera": "accused",
+          "text": "There is no evidence I ordered a crime. Show the email. Without a written order, this is a show trial.",
+          "scrutiny": {
+            "label": "HIDING BEHIND GAPS",
+            "tags": ["hide_behind_gaps", "spin", "deny_clear_evidence"],
+            "analysis": "Rome Statute responsibility is not limited to signed emails. Incitement, aiding, common purpose, and superior failure-to-prevent are proven by pattern, power, and effect — not only a smoking memo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "rebuttal",
+      "label": "Rebuttal",
+      "beats": [
+        {
+          "speaker": "prosecution",
+          "camera": "prosecution",
+          "text": "Every defence line recycled the same machine: deny the pattern, inflate the fog, launder displacement as mercy, and treat missing paperwork as innocence. The Chamber has eyes.",
+          "scrutiny": null
+        },
+        {
+          "speaker": "prosecution",
+          "camera": "evidence",
+          "text": "Justice is not the absence of a perfect document. Justice is refusing to let gaps become a licence to erase a people from the frame of law.",
+          "scrutiny": null,
+          "exhibit": "EX-05"
+        }
+      ]
+    },
+    {
+      "id": "verdict",
+      "label": "Verdict",
+      "beats": [
+        {
+          "speaker": "judge",
+          "camera": "bench",
+          "text": "On the speculative record assembled here — public ICC process regarding Netanyahu, and the extended ministerial pattern regarding Smotrich and Ben-Gvir — this Chamber finds the charges sustained for the purpose of this model.",
+          "scrutiny": null
+        },
+        {
+          "speaker": "judge",
+          "camera": "accused",
+          "text": "Benjamin Netanyahu — GUILTY, as charged in this simulation. Bezalel Smotrich — GUILTY. Itamar Ben-Gvir — GUILTY. The fiction of endless exception ends at the bench of law.",
+          "scrutiny": null,
+          "verdict": true
+        },
+        {
+          "speaker": "judge",
+          "camera": "wide",
+          "text": "Sentence in this artistic model: referral for arrest and surrender under a Rome-Statute logic; removal from power; and a public archive of the evidence so denial cannot outrun memory. Justice is not revenge — it is the refusal to let atrocity write the last word.",
+          "scrutiny": null,
+          "verdict": true
+        }
+      ]
+    }
+  ]
+}

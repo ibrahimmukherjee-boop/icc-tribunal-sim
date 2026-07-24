@@ -1,0 +1,23 @@
+{
+  "name": "icc-tribunal-sim",
+  "version": "1.0.0",
+  "description": "Open-source stylized 3D speculative tribunal simulation exploring ICC-framed accountability for Netanyahu, Smotrich, and Ben Gvir.",
+  "private": false,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve -l 5173 .",
+    "pages": "echo 'Push to GitHub and enable Pages on / (root) or use docs/'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ibrahimmukherjee-boop/icc-tribunal-sim.git"
+  },
+  "keywords": [
+    "icc",
+    "threejs",
+    "simulation",
+    "open-source",
+    "accountability",
+    "speculative-justice"
+  ]
+}
