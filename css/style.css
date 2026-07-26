@@ -320,8 +320,10 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
   background: rgba(20, 4, 4, 0.92);
   box-shadow: 0 0 80px rgba(196, 59, 59, 0.35);
   animation: pulseIn 0.6s ease;
+  pointer-events: none;
 }
-.verdict-banner.show { display: block; }
+.verdict-banner[hidden] { display: none !important; }
+.verdict-banner.show:not([hidden]) { display: block; }
 .verdict-banner h2 {
   margin: 0;
   font-family: var(--serif);

@@ -22,7 +22,7 @@
   <div id="canvas-wrap" aria-hidden="true"></div>
   <div class="veil"></div>
 
-  <div id="verdict-banner" class="verdict-banner" aria-live="polite">
+  <div id="verdict-banner" class="verdict-banner" hidden aria-live="polite">
     <h2>Guilty</h2>
     <p>Netanyahu · Smotrich · Ben-Gvir — facts established · trial before the trial</p>
   </div>
@@ -59,7 +59,6 @@
         <div class="controls">
           <button id="btn-prev" type="button">Back</button>
           <button id="btn-next" class="primary" type="button">Advance</button>
-          <button id="btn-verdict" type="button">Jump to verdict</button>
           <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
           <span class="mono" id="step-count">0 / 0</span>
         </div>
@@ -85,10 +84,10 @@
         <li>3D chamber: Prosecution, Defense, Judge, three accused</li>
         <li>Exhibits tied to Forensic Architecture, Airwars, palestine-datasets, OCHA, UNRWA, WHO, ICJ, ICC</li>
         <li>Every defence line runs through <strong>lie detection</strong> against the open record</li>
-        <li>Verdict: <strong>GUILTY</strong> — facts established on the public archive</li>
+        <li>Advance through the full hearing — the verdict appears only at the end</li>
       </ul>
       <p>
-        Drag to orbit. Use <strong>Advance</strong> or ← → / Space.
+        Drag to orbit. Use <strong>Advance</strong> or ← → / Space. No skipping ahead.
       </p>
       <div class="modal-actions">
         <button id="btn-enter" class="primary" type="button">Open the record</button>

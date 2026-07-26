@@ -13,7 +13,7 @@ This is the **trial before the trial**: the open record of the genocide in Gaza,
 - **Exhibits** tied to public court dockets and open data
 - **Lie detection** on every accused/defense line — *lie / obfuscation / deny clear evidence / hide behind gaps / spin* — with **Refuted by** links
 - **Genocide documentation panel** — websites + GitHub repos that keep the data
-- **Guilty verdict** on the facts already public
+- **Verdict only after the full hearing** — no skip button; Guilty banner appears at the end
 
 ## Genocide documentation (in-app + below)
 
@@ -70,8 +70,9 @@ npx --yes serve -l 5173 .
 | --- | --- |
 | **Advance** / `→` / `Space` | Next beat |
 | **Back** / `←` | Previous beat |
-| **Jump to verdict** | Skip to conviction |
 | Drag on canvas | Orbit chamber |
+
+The Guilty banner stays hidden until you reach the final verdict beats.
 
 ## Layout
 

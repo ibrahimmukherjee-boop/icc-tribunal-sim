@@ -213,18 +213,23 @@ export function createTribunal(container) {
     if (on) {
       scene.fog.color.set(0x2a0606);
       rim.color.set(0xc43b3b);
-      Object.values(figures).forEach((f) => {
-        if (["netanyahu", "smotrich", "ben-gvir"].includes(
-          Object.keys(figures).find((k) => figures[k] === f)
-        )) {
-          // tint handled below via names
-        }
-      });
       ["netanyahu", "smotrich", "ben-gvir"].forEach((k) => {
         figures[k].traverse((o) => {
           if (o.isMesh && o.material && o.material.emissive) {
             o.material.emissive = new THREE.Color(0x5a0000);
             o.material.emissiveIntensity = 0.35;
+          }
+        });
+      });
+    } else {
+      scene.fog.color.set(0x07080c);
+      rim.color.set(0x6ec4c4);
+      spot.intensity = 1.2;
+      ["netanyahu", "smotrich", "ben-gvir"].forEach((k) => {
+        figures[k].traverse((o) => {
+          if (o.isMesh && o.material && o.material.emissive) {
+            o.material.emissive = new THREE.Color(0x000000);
+            o.material.emissiveIntensity = 0;
           }
         });
       });

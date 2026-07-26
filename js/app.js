@@ -147,9 +147,15 @@ function showBeat() {
   state.tribunal.setCamera(beat.camera || "wide");
   state.tribunal.setSpeaker(beat.speaker);
 
+  const banner = document.getElementById("verdict-banner");
   if (beat.verdict) {
-    document.getElementById("verdict-banner").classList.add("show");
+    banner.hidden = false;
+    banner.classList.add("show");
     state.tribunal.setConvictionMode(true);
+  } else {
+    banner.hidden = true;
+    banner.classList.remove("show");
+    state.tribunal.setConvictionMode(false);
   }
 
   document.getElementById("btn-prev").disabled = state.index === 0;
@@ -169,17 +175,13 @@ function prev() {
   }
 }
 
-function jumpVerdict() {
-  const i = state.beats.findIndex((b) => b.verdict);
-  if (i >= 0) {
-    state.index = i;
-    showBeat();
-  }
-}
-
 window.addEventListener("DOMContentLoaded", async () => {
   state.tribunal = createTribunal(document.getElementById("canvas-wrap"));
   await load();
+
+  const banner = document.getElementById("verdict-banner");
+  banner.hidden = true;
+  banner.classList.remove("show");
 
   document.getElementById("btn-enter").addEventListener("click", () => {
     document.getElementById("intro-modal").classList.add("hidden");
@@ -187,7 +189,6 @@ window.addEventListener("DOMContentLoaded", async () => {
   });
   document.getElementById("btn-next").addEventListener("click", next);
   document.getElementById("btn-prev").addEventListener("click", prev);
-  document.getElementById("btn-verdict").addEventListener("click", jumpVerdict);
 
   window.addEventListener("keydown", (e) => {
     if (e.key === "ArrowRight" || e.key === " ") {
