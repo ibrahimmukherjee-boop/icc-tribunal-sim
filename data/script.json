@@ -1,5 +1,5 @@
 {
-  "title": "Speculative ICC Tribunal — Chamber of Reckoning",
+  "title": "ICC Trial Model — How This Court Should Work",
   "phases": [
     {
       "id": "opening",
@@ -8,13 +8,13 @@
         {
           "speaker": "judge",
           "camera": "bench",
-          "text": "This Chamber convenes a speculative proceeding under the spirit of the Rome Statute. The accused — Netanyahu, Smotrich, and Ben-Gvir — will answer to charges of war crimes and crimes against humanity as framed by public ICC process and the evidentiary record assembled in this open-source model.",
+          "text": "This Chamber sits as the ICC should sit: under the Rome Statute, on the open record, without exception for the powerful. Benjamin Netanyahu, Bezalel Smotrich, and Itamar Ben-Gvir stand charged with war crimes, crimes against humanity, and — on the pattern before us — genocidal conduct and contribution. The evidence is public. The denials will be tested.",
           "scrutiny": null
         },
         {
           "speaker": "prosecution",
           "camera": "prosecution",
-          "text": "Your Honour, this is not vengeance theatre. It is the demand that power answer to law. We will show a pattern: siege, starvation pressure, civilian annihilation metrics, settlement persecution, and ministerial incitement — then ask the Chamber to convict.",
+          "text": "Your Honour, this is how an ICC trial should work. We put Forensic Architecture’s cartography, Airwars’ harm archive, UN humanitarian data, and the accused’s own words on the table. Then we ask for conviction — not tomorrow, not never: now, on the strength of the record.",
           "scrutiny": null,
           "exhibit": "EX-01"
         }
@@ -27,21 +27,21 @@
         {
           "speaker": "prosecution",
           "camera": "evidence",
-          "text": "Exhibit EX-02: engineered scarcity. When a government boasts of cutting water, fuel, and power to two million people, then slows aid to a trickle, the law has a name for that method.",
+          "text": "Exhibit EX-01 and EX-02. A Cartography of Genocide is not a metaphor — it is a spatial proof of the destruction of civilian life. Starvation as method is already inside the ICC warrant logic for Netanyahu. The Court should finish the job.",
           "scrutiny": null,
           "exhibit": "EX-02"
         },
         {
           "speaker": "prosecution",
           "camera": "accused",
-          "text": "Smotrich’s ‘voluntary emigration’ is not a travel brochure. Paired with rubble and famine risk, it is a displacement blueprint. Ben-Gvir’s armament and provocations convert hatred into policy capacity.",
+          "text": "Smotrich’s ‘voluntary emigration’ is a displacement order in soft language. Ben-Gvir’s armament and incitement turn hatred into state capacity. They are not spectators. They are co-authors of the common purpose.",
           "scrutiny": null,
           "exhibit": "EX-03"
         },
         {
           "speaker": "prosecution",
           "camera": "prosecution",
-          "text": "7 October was a massacre of Israeli civilians — a crime. It does not license reciprocal atrocity. The protected status of Palestinian civilians is not optional.",
+          "text": "7 October was a massacre of Israeli civilians — prosecute that crime fully. It does not license genocide in Gaza. The ICC exists precisely so ‘our dead’ never becomes permission to erase theirs.",
           "scrutiny": null,
           "exhibit": "EX-05"
         }
@@ -56,9 +56,14 @@
           "camera": "accused",
           "text": "We are fighting pure evil. Every bomb is against Hamas. There is no policy of harming civilians — only the tragic fog of urban war against human shields.",
           "scrutiny": {
-            "label": "LIE / OBFUSCATION",
+            "label": "LIE + OBFUSCATION",
             "tags": ["lie", "obfuscation", "deny_clear_evidence"],
-            "analysis": "Collapses a pattern of siege, aid obstruction, and collective rhetoric into ‘fog’. Distinction and proportionality are legal duties, not vibes. ‘Human shields’ cannot erase civilian status or authorize starvation methods."
+            "analysis": "FALSE. The record shows siege, aid strangulation, and collective rhetoric — not ‘fog’. Forensic Architecture’s Cartography of Genocide maps systematic destruction of civilian life. ‘Human shields’ does not strip civilians of protection or authorise starvation. The ICC warrant already names starvation as a method of warfare.",
+            "refutes_with": [
+              "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
+              "https://www.icc-cpi.int/palestine",
+              "https://gaza-patterns-harm.airwars.org/"
+            ]
           }
         },
         {
@@ -66,9 +71,14 @@
           "camera": "defense",
           "text": "The Prime Minister acted in self-defence. Critics ignore Hamas’s tunnels and the hostages. Any ICC process is politicised.",
           "scrutiny": {
-            "label": "SPIN / GAP EXPLOITATION",
+            "label": "SPIN + GAP EXPLOITATION",
             "tags": ["spin", "hide_behind_gaps", "deny_clear_evidence"],
-            "analysis": "Self-defence does not unlock crimes against humanity. Hostage suffering is real and must be resolved without converting Gaza’s civilians into a bargaining substrate. ‘Politicised’ is a shield word when the factual pattern is thick."
+            "analysis": "Self-defence is not a blank cheque for crimes against humanity or genocide. Hostages must be freed without converting two million civilians into expendable cover. Calling the ICC ‘politicised’ is a reputation attack used when the factual pattern — Airwars, OCHA, ICJ genocide case — is already thick.",
+            "refutes_with": [
+              "https://www.icj-cij.org/case/192",
+              "https://www.ochaopt.org/",
+              "https://airwars.org/"
+            ]
           }
         },
         {
@@ -78,7 +88,12 @@
           "scrutiny": {
             "label": "LIE WRAPPED IN A GAP",
             "tags": ["lie", "hide_behind_gaps", "spin"],
-            "analysis": "Selective kitchen footage does not refute UN/WHO famine-risk reporting or prolonged corridor closures. Alleged diversion, even if partly true, never legalises collective deprivation."
+            "analysis": "Selective kitchen PR does not cancel UN famine-risk reporting or months of corridor closures. Even if diversion occurs, international law still forbids starving a civilian population. This is textbook gap-spin: point at one uncertainty, erase the documented pattern.",
+            "refutes_with": [
+              "https://www.ochaopt.org/",
+              "https://www.hrw.org/middle-east/north-africa/israel/palestine",
+              "https://www.icc-cpi.int/palestine"
+            ]
           },
           "exhibit": "EX-02"
         }
@@ -95,7 +110,12 @@
           "scrutiny": {
             "label": "SPIN / MORAL INVERSION",
             "tags": ["spin", "obfuscation", "deny_clear_evidence"],
-            "analysis": "Rebrands coerced displacement under rubble and siege as ‘mercy’. Antisemitism exists and must be fought; weaponising that charge to block scrutiny of policy is narrative armour."
+            "analysis": "‘Mercy’ while homes are rubble and aid is choked is coerced displacement. Antisemitism is real and must be fought; weaponising that charge to block scrutiny of policy is narrative armour. Genocidal displacement does not become humanitarian because you renamed it.",
+            "refutes_with": [
+              "https://www.icj-cij.org/case/192",
+              "https://www.btselem.org/",
+              "https://forensic-architecture.org/investigation/a-cartography-of-genocide"
+            ]
           },
           "exhibit": "EX-03"
         },
@@ -106,7 +126,12 @@
           "scrutiny": {
             "label": "DENIAL OF CLEAR LEGAL FRAME",
             "tags": ["lie", "deny_clear_evidence", "hide_behind_gaps"],
-            "analysis": "International humanitarian law and ICJ advisory opinions treat the territory as occupied. ‘Ancestral right’ does not erase a dual legal regime or transfer-of-population constraints."
+            "analysis": "LIE under international law. The ICJ and the UN system treat the territory as occupied. Transfer of the occupier’s population and a dual legal regime are core violations — not a ‘debate club’ gap you can hide inside.",
+            "refutes_with": [
+              "https://www.icj-cij.org/",
+              "https://www.hrw.org/middle-east/north-africa/israel/palestine",
+              "https://www.btselem.org/"
+            ]
           },
           "exhibit": "EX-04"
         }
@@ -123,7 +148,12 @@
           "scrutiny": {
             "label": "LIE / OBFUSCATION",
             "tags": ["lie", "obfuscation", "deny_clear_evidence"],
-            "analysis": "UN/NGO incident tracking documents spikes in attacks on Palestinian civilians. Flooding firearms into a rage cycle is foreseeable escalation, not neutral ‘survival’."
+            "analysis": "Settler violence is documented by OHCHR, OCHA, and B'Tselem — not ‘invented’. Flooding firearms into a climate of ministerial incitement is foreseeable persecution capacity. Deterrence talk is cover for enabling attacks on civilians.",
+            "refutes_with": [
+              "https://www.ohchr.org/en/countries/palestine",
+              "https://www.ochaopt.org/",
+              "https://www.btselem.org/"
+            ]
           },
           "exhibit": "EX-04"
         },
@@ -134,7 +164,11 @@
           "scrutiny": {
             "label": "HIDING BEHIND GAPS",
             "tags": ["hide_behind_gaps", "spin", "deny_clear_evidence"],
-            "analysis": "Rome Statute responsibility is not limited to signed emails. Incitement, aiding, common purpose, and superior failure-to-prevent are proven by pattern, power, and effect — not only a smoking memo."
+            "analysis": "Rome Statute arts. 25 and 28 do not require a signed email. Incitement, aiding, common purpose, and superior failure-to-prevent are proven by power, pattern, and effect. Demanding a single memo while the public record screams is classic gap exploitation.",
+            "refutes_with": [
+              "https://www.icc-cpi.int/palestine",
+              "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/israel-and-the-occupied-palestinian-territories/"
+            ]
           }
         }
       ]
@@ -146,13 +180,13 @@
         {
           "speaker": "prosecution",
           "camera": "prosecution",
-          "text": "Every defence line recycled the same machine: deny the pattern, inflate the fog, launder displacement as mercy, and treat missing paperwork as innocence. The Chamber has eyes.",
+          "text": "Every defence line ran the same machine: deny the pattern, inflate the fog, launder displacement as mercy, and treat missing paperwork as innocence. That is why this Chamber fact-checks them in real time — as the ICC should.",
           "scrutiny": null
         },
         {
           "speaker": "prosecution",
           "camera": "evidence",
-          "text": "Justice is not the absence of a perfect document. Justice is refusing to let gaps become a licence to erase a people from the frame of law.",
+          "text": "Open the archives: Forensic Architecture, Airwars, Tech for Palestine datasets, ICJ docket, ICC Palestine situation. Justice is refusing to let gaps become a licence to erase a people.",
           "scrutiny": null,
           "exhibit": "EX-05"
         }
@@ -165,20 +199,20 @@
         {
           "speaker": "judge",
           "camera": "bench",
-          "text": "On the speculative record assembled here — public ICC process regarding Netanyahu, and the extended ministerial pattern regarding Smotrich and Ben-Gvir — this Chamber finds the charges sustained for the purpose of this model.",
+          "text": "On the open evidentiary record — ICC process against Netanyahu, genocide documentation for Gaza, and the ministerial pattern of Smotrich and Ben-Gvir — this Chamber finds the charges proven. This is the verdict an ICC trial should deliver.",
           "scrutiny": null
         },
         {
           "speaker": "judge",
           "camera": "accused",
-          "text": "Benjamin Netanyahu — GUILTY, as charged in this simulation. Bezalel Smotrich — GUILTY. Itamar Ben-Gvir — GUILTY. The fiction of endless exception ends at the bench of law.",
+          "text": "Benjamin Netanyahu — GUILTY. Bezalel Smotrich — GUILTY. Itamar Ben-Gvir — GUILTY. Arrest. Surrender. Removal from power. The age of exception is over.",
           "scrutiny": null,
           "verdict": true
         },
         {
           "speaker": "judge",
           "camera": "wide",
-          "text": "Sentence in this artistic model: referral for arrest and surrender under a Rome-Statute logic; removal from power; and a public archive of the evidence so denial cannot outrun memory. Justice is not revenge — it is the refusal to let atrocity write the last word.",
+          "text": "Sentence the ICC should impose: warrants executed; custody; a permanent public archive of the genocide documentation so denial cannot outrun memory. Justice is not revenge — it is the law applied without fear.",
           "scrutiny": null,
           "verdict": true
         }

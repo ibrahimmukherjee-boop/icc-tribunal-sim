@@ -1,15 +1,96 @@
 {
-  "disclaimer": "This dossier compiles publicly reported allegations, official ICC communications, and widely documented political statements for an artistic / educational simulation. It is not a court filing and does not determine guilt under law.",
+  "stance": "This open-source chamber shows how an ICC trial should work: put the evidence on the record, refuse denial rhetoric, and convict when the pattern meets the Rome Statute. Netanyahu already faces ICC arrest warrants; Smotrich and Ben-Gvir belong in the same dock under individual and common-purpose responsibility.",
   "legal_frame": {
     "instrument": "Rome Statute of the International Criminal Court",
     "articles_highlighted": [
+      { "id": "6", "title": "Genocide", "notes": "Killing, serious harm, and conditions of life calculated to bring about physical destruction of a group, in whole or in part, with intent." },
       { "id": "7", "title": "Crimes against humanity", "notes": "Murder, extermination, persecution, other inhumane acts as part of a widespread or systematic attack." },
-      { "id": "8", "title": "War crimes", "notes": "Including intentional attacks on civilians, starvation of civilians as a method of warfare, transfer of population." },
+      { "id": "8", "title": "War crimes", "notes": "Attacks on civilians, starvation of civilians as a method of warfare, unlawful transfer of population." },
       { "id": "25", "title": "Individual criminal responsibility", "notes": "Ordering, soliciting, inducing, aiding and abetting, or contributing to a common purpose." },
-      { "id": "28", "title": "Command responsibility", "notes": "Superior responsibility for crimes of subordinates when the superior knew or should have known and failed to prevent or punish." }
+      { "id": "28", "title": "Command responsibility", "notes": "Superior responsibility when the superior knew or should have known and failed to prevent or punish." }
     ],
-    "icc_status_note": "In November 2024 the ICC Pre-Trial Chamber issued public arrest warrants concerning the Situation in the State of Palestine, including against Benjamin Netanyahu, on war-crimes and crimes-against-humanity grounds as alleged by the Prosecutor. This simulation extends a speculative accountability narrative to additional Israeli ministers frequently named in public advocacy and UN/NGO reporting (Smotrich, Ben Gvir). That extension is artistic framing, not a claim that the ICC has already convicted them."
+    "icc_status_note": "The ICC has issued arrest warrants in the Situation in the State of Palestine, including against Benjamin Netanyahu, for war crimes and crimes against humanity. This chamber models the full trial the Court should run — and extends the dock to Smotrich and Ben-Gvir, whose public policies and speech form part of the same criminal purpose."
   },
+  "genocide_documentation": [
+    {
+      "name": "Forensic Architecture — A Cartography of Genocide",
+      "kind": "open investigation platform",
+      "url": "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
+      "note": "Spatial analysis of Israeli military conduct in Gaza since Oct 2023; interactive cartography + long-form report used in accountability litigation."
+    },
+    {
+      "name": "Airwars — Gaza Patterns of Harm",
+      "kind": "open-source casualty methodology",
+      "url": "https://gaza-patterns-harm.airwars.org/",
+      "note": "Incident-based civilian harm archive with replicable OSINT methodology."
+    },
+    {
+      "name": "Airwars — main archive",
+      "kind": "open database",
+      "url": "https://airwars.org/",
+      "note": "Public civilian-harm assessments across conflicts, including Gaza."
+    },
+    {
+      "name": "Tech for Palestine — palestine-datasets",
+      "kind": "open-source GitHub",
+      "url": "https://github.com/TechForPalestine/palestine-datasets",
+      "note": "Open datasets aggregating killed / casualty data for Gaza for civic and research use."
+    },
+    {
+      "name": "TentNetFA (Forensic Architecture collab)",
+      "kind": "open-source GitHub",
+      "url": "https://github.com/algorithmicgovernance/TentNetFA",
+      "note": "ML on satellite imagery to track displacement tents — supports Cartography of Genocide analysis."
+    },
+    {
+      "name": "ICJ — South Africa v. Israel (Genocide Convention)",
+      "kind": "international court docket",
+      "url": "https://www.icj-cij.org/case/192",
+      "note": "Application of the Genocide Convention in Gaza; provisional measures and ongoing proceedings."
+    },
+    {
+      "name": "OHCHR / UN human rights reporting",
+      "kind": "UN documentation",
+      "url": "https://www.ohchr.org/en/countries/palestine",
+      "note": "UN rights reporting on occupied Palestinian territory, including Gaza."
+    },
+    {
+      "name": "UN OCHA — occupied Palestinian territory",
+      "kind": "humanitarian data",
+      "url": "https://www.ochaopt.org/",
+      "note": "Displacement, aid access, casualties, and humanitarian indicators."
+    },
+    {
+      "name": "Amnesty International — Gaza investigations",
+      "kind": "rights documentation",
+      "url": "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/israel-and-the-occupied-palestinian-territories/",
+      "note": "Investigations concluding genocide / unlawful killings and destruction patterns."
+    },
+    {
+      "name": "Human Rights Watch",
+      "kind": "rights documentation",
+      "url": "https://www.hrw.org/middle-east/north-africa/israel/palestine",
+      "note": "War crimes, crimes against humanity, and starvation-as-weapon reporting."
+    },
+    {
+      "name": "B'Tselem",
+      "kind": "Israeli human rights org",
+      "url": "https://www.btselem.org/",
+      "note": "Documentation of occupation violence, Gaza assault, and settler attacks."
+    },
+    {
+      "name": "Euro-Med Human Rights Monitor",
+      "kind": "field documentation",
+      "url": "https://euromedmonitor.org/en",
+      "note": "Field reporting on mass killing, displacement, and destruction in Gaza."
+    },
+    {
+      "name": "ICC — Situation in the State of Palestine",
+      "kind": "court docket",
+      "url": "https://www.icc-cpi.int/palestine",
+      "note": "Official ICC page for the Palestine situation, including warrant decisions."
+    }
+  ],
   "accused": [
     {
       "id": "netanyahu",
@@ -17,33 +98,29 @@
       "role": "Prime Minister of Israel",
       "charges_sim": [
         "War crime: starvation of civilians as a method of warfare (Rome Statute art. 8)",
-        "Crimes against humanity: murder, persecution, other inhumane acts (art. 7)",
-        "Command / superior responsibility for a sustained campaign against Gaza’s civilian population"
+        "Crimes against humanity: murder, extermination, persecution, other inhumane acts (art. 7)",
+        "Genocide — contribution and command responsibility where intent is evidenced by pattern + rhetoric (art. 6)",
+        "Command / superior responsibility for the campaign against Gaza’s civilian population"
       ],
       "public_record_hooks": [
         {
-          "title": "ICC arrest warrant (public reporting, Nov 2024)",
-          "summary": "ICC Pre-Trial Chamber I issued a warrant regarding Netanyahu in the Palestine situation; allegations include starvation as a method of warfare and other crimes against humanity / war crimes during the Gaza campaign.",
+          "title": "ICC arrest warrant",
+          "summary": "ICC Pre-Trial Chamber issued a warrant regarding Netanyahu in the Palestine situation — war crimes and crimes against humanity including starvation as a method of warfare.",
+          "sources": ["https://www.icc-cpi.int/palestine"]
+        },
+        {
+          "title": "Siege, aid obstruction, civilian destruction",
+          "summary": "UN agencies, Forensic Architecture, Airwars, WHO and major NGOs document catastrophic civilian death, destruction of life-supporting infrastructure, and engineered scarcity.",
           "sources": [
-            "https://www.icc-cpi.int/",
-            "https://www.ohchr.org/"
+            "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
+            "https://gaza-patterns-harm.airwars.org/",
+            "https://www.ochaopt.org/"
           ]
         },
         {
-          "title": "Siege, aid obstruction, and civilian harm metrics",
-          "summary": "UN agencies, WHO, and major NGOs documented catastrophic civilian casualties, destruction of housing and hospitals, and prolonged restrictions on food, fuel, water, and medical supplies.",
-          "sources": [
-            "https://www.unocha.org/",
-            "https://www.who.int/"
-          ]
-        },
-        {
-          "title": "Public rhetoric of collective punishment",
-          "summary": "Widely reported statements by senior Israeli officials after 7 October 2023 framed Gaza’s population in collective terms (‘human animals’, cut power/water/fuel), used by prosecutors and advocates as evidence of intent or reckless disregard.",
-          "sources": [
-            "https://www.amnesty.org/",
-            "https://www.hrw.org/"
-          ]
+          "title": "Collective punishment rhetoric",
+          "summary": "Senior officials’ post-7-Oct statements framing Gaza’s population collectively and boasting of cut power/water/fuel — intent evidence, not ‘fog’.",
+          "sources": ["https://www.amnesty.org/", "https://www.hrw.org/"]
         }
       ]
     },
@@ -52,33 +129,20 @@
       "name": "Bezalel Smotrich",
       "role": "Minister of Finance; settlement / West Bank civil authority influence",
       "charges_sim": [
-        "Aiding and contributing to unlawful transfer / settlement expansion policies",
-        "Persecution and other inhumane acts through engineered deprivation and displacement pressure",
-        "Incitement / common-purpose contribution to crimes against a protected civilian population"
+        "Contribution to unlawful transfer / demographic engineering (‘voluntary emigration’)",
+        "Persecution and other inhumane acts through deprivation and displacement pressure",
+        "Common-purpose contribution to crimes against a protected civilian population"
       ],
       "public_record_hooks": [
         {
-          "title": "‘Voluntary emigration’ and demographic engineering rhetoric",
-          "summary": "Public remarks advocating large-scale departure of Palestinians from Gaza, paired with budget and settlement power, are treated in this simulation as intent signals for displacement.",
-          "sources": [
-            "https://www.btselem.org/",
-            "https://www.ohchr.org/"
-          ]
+          "title": "‘Voluntary emigration’ as policy signal",
+          "summary": "Public advocacy of large-scale Palestinian departure from Gaza while financing and settlement power reshape the map — displacement intent.",
+          "sources": ["https://www.btselem.org/", "https://www.ohchr.org/"]
         },
         {
           "title": "Settlement acceleration & dual legal regime",
-          "summary": "Documented expansion of settlements, outposts, and differential law for Palestinians under occupation — a structural backdrop for persecution theories under art. 7.",
-          "sources": [
-            "https://www.un.org/unispal/",
-            "https://www.hrw.org/"
-          ]
-        },
-        {
-          "title": "Finance ministry leverage over civilian life",
-          "summary": "Control of budgets, banking channels, and municipal funding used to reward settlements and squeeze Palestinian governance — presented here as material contribution.",
-          "sources": [
-            "https://www.crisisgroup.org/"
-          ]
+          "summary": "Documented expansion of settlements and differential law under occupation — persecution architecture under art. 7.",
+          "sources": ["https://www.hrw.org/", "https://www.btselem.org/"]
         }
       ]
     },
@@ -93,27 +157,14 @@
       ],
       "public_record_hooks": [
         {
-          "title": "Record of incitement and Kahanist politics",
-          "summary": "Long public record of far-right activism, praise of extremists, and provocations at holy sites — used here as character and intent evidence for persecution.",
-          "sources": [
-            "https://www.amnesty.org/",
-            "https://www.btselem.org/"
-          ]
+          "title": "Incitement record & Kahanist politics",
+          "summary": "Long public record of far-right activism and provocations — intent and character evidence for persecution.",
+          "sources": ["https://www.amnesty.org/", "https://www.btselem.org/"]
         },
         {
-          "title": "Civilian armament drives",
-          "summary": "As National Security Minister, rapid expansion of firearm licensing and distribution to civilians during wartime — framed as foreseeable escalation of unlawful violence.",
-          "sources": [
-            "https://www.hrw.org/"
-          ]
-        },
-        {
-          "title": "Settler violence under weak restraint",
-          "summary": "UN and NGO reporting of spikes in settler attacks in the West Bank with inadequate protection of Palestinian civilians — command-adjacent negligence narrative in this sim.",
-          "sources": [
-            "https://www.ohchr.org/",
-            "https://www.unocha.org/"
-          ]
+          "title": "Civilian armament + settler violence",
+          "summary": "Rapid firearm expansion alongside documented spikes in settler attacks on Palestinians — foreseeable escalation.",
+          "sources": ["https://www.ohchr.org/", "https://www.ochaopt.org/"]
         }
       ]
     }
@@ -121,43 +172,63 @@
   "exhibits": [
     {
       "id": "EX-01",
-      "title": "Pattern of civilian infrastructure destruction",
-      "type": "satellite / humanitarian",
-      "claim": "Widespread destruction of residential blocks, hospitals, universities, and water systems consistent with an attack on a civilian population — not isolated targeting errors.",
-      "rebuttal_spin": "Defense will call it ‘urban warfare against tunnels’.",
-      "scrutiny": "Tunnel claims do not erase duty to distinguish; proportionality and precautions are not slogans."
+      "title": "Cartography of civilian annihilation",
+      "type": "spatial / OSINT",
+      "claim": "Near-total destruction of civilian life in Gaza is documented at scale — homes, hospitals, universities, water and food systems — consistent with an attack on a people, not isolated targeting errors.",
+      "rebuttal_spin": "Defense calls it ‘urban warfare against tunnels’.",
+      "scrutiny": "Tunnel narratives do not cancel distinction, proportionality, or the duty to allow life-sustaining aid.",
+      "docs": [
+        "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
+        "https://gaza-patterns-harm.airwars.org/"
+      ]
     },
     {
       "id": "EX-02",
-      "title": "Aid, calories, and engineered scarcity",
+      "title": "Starvation as method",
       "type": "humanitarian logistics",
-      "claim": "Repeated closure regimes, inspection bottlenecks, and public vows to deny fuel/power/water support a starvation-as-method theory.",
-      "rebuttal_spin": "Defense will say Hamas steals aid.",
-      "scrutiny": "Diversion allegations, even if true in part, do not authorize collective starvation of a civilian population."
+      "claim": "Closures, inspection bottlenecks, and public vows to deny fuel/power/water support starvation-as-method and conditions of life calculated to destroy.",
+      "rebuttal_spin": "Defense says Hamas steals aid.",
+      "scrutiny": "Alleged diversion never legalises collective starvation of a civilian population.",
+      "docs": [
+        "https://www.ochaopt.org/",
+        "https://www.hrw.org/middle-east/north-africa/israel/palestine"
+      ]
     },
     {
       "id": "EX-03",
-      "title": "Displacement rhetoric as policy signal",
+      "title": "Displacement rhetoric as policy",
       "type": "political speech",
-      "claim": "Calls for ‘voluntary emigration’, ‘flattening’, or permanent demographic change show purpose beyond hostage recovery.",
-      "rebuttal_spin": "Defense will call it wartime hyperbole.",
-      "scrutiny": "When rhetoric aligns with budgets, maps, and operations, hyperbole becomes evidence of intent."
+      "claim": "‘Voluntary emigration’, flattening talk, and demographic engineering show purpose beyond hostage recovery — genocidal and persecutory intent signals.",
+      "rebuttal_spin": "Defense calls it wartime hyperbole.",
+      "scrutiny": "When rhetoric aligns with operations, budgets, and maps, it is evidence.",
+      "docs": [
+        "https://www.icj-cij.org/case/192",
+        "https://www.btselem.org/"
+      ]
     },
     {
       "id": "EX-04",
       "title": "Settler violence & dual system",
       "type": "occupation structure",
-      "claim": "A dual legal and security system plus armed civilian expansion creates foreseeable persecution.",
-      "rebuttal_spin": "Defense will blame ‘a few extremists’.",
-      "scrutiny": "Scale, frequency, and ministerial cheering refute the ‘few bad apples’ gap."
+      "claim": "Dual law plus armed civilian expansion creates foreseeable persecution across the West Bank and feeds the same common purpose.",
+      "rebuttal_spin": "Defense blames ‘a few extremists’.",
+      "scrutiny": "Scale, frequency, and ministerial cheering refute ‘few bad apples’.",
+      "docs": [
+        "https://www.btselem.org/",
+        "https://www.ohchr.org/en/countries/palestine"
+      ]
     },
     {
       "id": "EX-05",
-      "title": "7 October crimes do not license reciprocal atrocity",
+      "title": "No reciprocal atrocity licence",
       "type": "legal principle",
-      "claim": "Hamas’s atrocities against Israeli civilians are crimes. They do not legalize crimes against Palestinian civilians.",
-      "rebuttal_spin": "Defense will collapse all critique into ‘support for Hamas’.",
-      "scrutiny": "That collapse is a narrative weapon — it erases the protected status of civilians under IHL."
+      "claim": "Hamas’s 7 October crimes against Israeli civilians are crimes. They do not legalise genocide, starvation, or collective punishment of Palestinian civilians.",
+      "rebuttal_spin": "Defense collapses critique into ‘support for Hamas’.",
+      "scrutiny": "That collapse is a narrative weapon designed to erase civilian protection under IHL.",
+      "docs": [
+        "https://www.icc-cpi.int/palestine",
+        "https://www.icj-cij.org/case/192"
+      ]
     }
   ]
 }

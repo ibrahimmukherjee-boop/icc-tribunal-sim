@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ICC Tribunal Sim — Speculative Chamber of Reckoning</title>
-  <meta name="description" content="Open-source stylized 3D speculative tribunal simulation exploring ICC-framed accountability for Netanyahu, Smotrich, and Ben-Gvir." />
+  <title>ICC Trial Model — How the Court Should Work</title>
+  <meta name="description" content="Open-source stylized 3D model of how an ICC trial should work: evidence, real-time lie detection, genocide documentation for Gaza, conviction of Netanyahu, Smotrich, and Ben-Gvir." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@450;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
@@ -24,24 +24,27 @@
 
   <div id="verdict-banner" class="verdict-banner" aria-live="polite">
     <h2>Guilty</h2>
-    <p>Netanyahu · Smotrich · Ben-Gvir — convicted in this model</p>
+    <p>Netanyahu · Smotrich · Ben-Gvir — the verdict the ICC should deliver</p>
   </div>
 
   <div class="ui">
     <header class="topbar">
       <div class="brand">
         <h1>Chamber of Reckoning</h1>
-        <p>Open-source speculative ICC tribunal · stylized 3D simulation</p>
+        <p>How an ICC trial should work · open-source 3D accountability model</p>
       </div>
-      <div class="badge">Not an official ICC proceeding · Artistic / educational model</div>
+      <div class="badge">Normative ICC trial model · Evidence-led · Convict the powerful</div>
     </header>
 
     <div class="mid">
       <aside class="panel left">
         <h2>Evidence</h2>
-        <p class="muted">Publicly reported patterns compiled for the model. Tap through the script to illuminate exhibits.</p>
+        <p class="muted">The record the Court should put first. Advance the trial to illuminate exhibits.</p>
         <div id="evidence-list"></div>
         <div id="active-exhibit" class="exhibit" hidden></div>
+        <h2 style="margin-top:1.2rem">Genocide documentation</h2>
+        <p class="muted">Open archives &amp; repos the ICC should treat as core material.</p>
+        <div id="docs-list"></div>
       </aside>
 
       <div class="stage-center">
@@ -64,7 +67,7 @@
 
       <aside class="panel right">
         <h2>Charges</h2>
-        <p class="muted">Rome-Statute framed charges inside this simulation. Extended to Smotrich & Ben-Gvir as artistic accountability modelling beyond the public Netanyahu warrant reporting.</p>
+        <p class="muted">Rome Statute charges as this Chamber holds they should be pleaded — including Smotrich &amp; Ben-Gvir in the dock with Netanyahu.</p>
         <div id="charges-list"></div>
       </aside>
     </div>
@@ -72,23 +75,22 @@
 
   <div id="intro-modal" class="modal">
     <div class="modal-card">
-      <h1>Speculative justice model</h1>
+      <h1>How the ICC trial should work</h1>
       <p>
-        This open-source project is a <strong>highly stylized 3D simulation</strong> — advocacy art and civic education —
-        imagining how an ICC-framed tribunal might present evidence, test denial rhetoric, and refuse to let
-        informational gaps become a licence for atrocity.
+        This open-source project is a <strong>confident, stylized 3D model of the trial the International Criminal Court should run</strong>:
+        put genocide documentation on the record, fact-check denial in real time, and convict.
       </p>
       <ul>
-        <li>Prosecution, Defense, Judge, and the three accused in a symbolic chamber</li>
-        <li>Evidence dossier drawn from public ICC reporting, UN/NGO documentation, and political speech</li>
-        <li>Whenever the accused / defense speak, <strong>adversarial scrutiny</strong> tags the line as lie, obfuscation, denial, or gap-spin</li>
-        <li>The script ends in conviction inside the model — a statement about how justice <em>should</em> run, not a claim that a real court has already finished trial</li>
+        <li>Prosecution, Defense, Judge, and the accused — Netanyahu, Smotrich, Ben-Gvir</li>
+        <li>Links to Forensic Architecture, Airwars, Tech for Palestine datasets, ICJ &amp; ICC dockets, UN/NGO archives</li>
+        <li>Whenever they speak, <strong>lie detection</strong> marks lie, obfuscation, denial of clear evidence, or gap-spin — with sources</li>
+        <li>Ends in <strong>GUILTY</strong> — the outcome accountability requires</li>
       </ul>
       <p>
-        Drag to orbit the chamber. Use <strong>Advance</strong> or ← → / Space.
+        Drag to orbit. Use <strong>Advance</strong> or ← → / Space.
       </p>
       <div class="modal-actions">
-        <button id="btn-enter" class="primary" type="button">Enter the chamber</button>
+        <button id="btn-enter" class="primary" type="button">Begin the trial</button>
         <a class="badge" href="https://github.com/ibrahimmukherjee-boop/icc-tribunal-sim" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>

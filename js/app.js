@@ -28,6 +28,7 @@ async function load() {
     p.beats.map((b) => ({ ...b, phase: p.label, phaseId: p.id }))
   );
   renderEvidenceRail();
+  renderDocs();
   renderCharges();
 }
 
@@ -44,6 +45,21 @@ function renderEvidenceRail() {
     .join("");
 }
 
+function renderDocs() {
+  const el = document.getElementById("docs-list");
+  const docs = state.evidence.genocide_documentation || [];
+  el.innerHTML = docs
+    .map(
+      (d) => `
+    <a class="doc-link" href="${d.url}" target="_blank" rel="noopener">
+      <strong>${d.name}</strong>
+      <span class="mono">${d.kind}</span>
+      <span class="muted">${d.note}</span>
+    </a>`
+    )
+    .join("");
+}
+
 function renderCharges() {
   const el = document.getElementById("charges-list");
   el.innerHTML = state.evidence.accused
@@ -52,10 +68,12 @@ function renderCharges() {
     <h3>${a.name}</h3>
     <div class="muted">${a.role}</div>
     ${a.charges_sim.map((c) => `<div class="charge">${c}</div>`).join("")}
-    <h3>Public record hooks</h3>
+    <h3>Record</h3>
     ${a.public_record_hooks
       .map(
-        (h) => `<div class="charge"><strong>${h.title}</strong><div class="muted">${h.summary}</div></div>`
+        (h) => `<div class="charge"><strong>${h.title}</strong><div class="muted">${h.summary}</div>
+        ${(h.sources || []).map((s) => `<div><a class="inline-link" href="${s}" target="_blank" rel="noopener">${s.replace(/^https?:\/\//, "").slice(0, 48)}</a></div>`).join("")}
+        </div>`
       )
       .join("")}`
     )
@@ -66,6 +84,16 @@ function scrutinyClass(tags = []) {
   if (tags.includes("hide_behind_gaps")) return "gap";
   if (tags.includes("spin") || tags.includes("obfuscation")) return "spin";
   return "";
+}
+
+function linkList(urls = []) {
+  if (!urls.length) return "";
+  return `<div class="refutes"><span class="mono">Refuted by</span>${urls
+    .map(
+      (u) =>
+        `<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\//, "").replace(/\/$/, "").slice(0, 56)}</a>`
+    )
+    .join("")}</div>`;
 }
 
 function showBeat() {
@@ -82,11 +110,12 @@ function showBeat() {
     box.hidden = false;
     box.className = `scrutiny ${scrutinyClass(beat.scrutiny.tags)}`;
     box.innerHTML = `
-      <div class="scrutiny-label">⚠ Adversarial scrutiny · ${beat.scrutiny.label}</div>
+      <div class="scrutiny-label">Lie detection · ${beat.scrutiny.label}</div>
       <div class="tags">${(beat.scrutiny.tags || [])
         .map((t) => `<span class="tag">${t.replaceAll("_", " ")}</span>`)
         .join("")}</div>
-      <div>${beat.scrutiny.analysis}</div>`;
+      <div>${beat.scrutiny.analysis}</div>
+      ${linkList(beat.scrutiny.refutes_with || [])}`;
   } else {
     box.hidden = true;
     box.innerHTML = "";
@@ -101,7 +130,8 @@ function showBeat() {
         <strong>${ex.id} · ${ex.title}</strong>
         <div>${ex.claim}</div>
         <div class="muted" style="margin-top:0.4rem">Expected spin: ${ex.rebuttal_spin}</div>
-        <div class="muted">Scrutiny: ${ex.scrutiny}</div>`;
+        <div class="muted">Court response: ${ex.scrutiny}</div>
+        ${linkList(ex.docs || [])}`;
       document.querySelectorAll("[data-ex]").forEach((n) => {
         n.style.outline = n.getAttribute("data-ex") === ex.id ? "1px solid #e8d2a0" : "none";
       });

@@ -1,7 +1,7 @@
 {
   "name": "icc-tribunal-sim",
   "version": "1.0.0",
-  "description": "Open-source stylized 3D speculative tribunal simulation exploring ICC-framed accountability for Netanyahu, Smotrich, and Ben Gvir.",
+  "description": "Open-source stylized 3D model of how an ICC trial should work — evidence, lie detection, Gaza genocide documentation, conviction of Netanyahu, Smotrich, and Ben-Gvir.",
   "private": false,
   "license": "MIT",
   "scripts": {
@@ -18,6 +18,7 @@
     "simulation",
     "open-source",
     "accountability",
-    "speculative-justice"
+    "accountability",
+    "genocide-documentation"
   ]
 }
