@@ -110,7 +110,7 @@ function showBeat() {
     box.hidden = false;
     box.className = `scrutiny ${scrutinyClass(beat.scrutiny.tags)}`;
     box.innerHTML = `
-      <div class="scrutiny-label">Lie detection · ${beat.scrutiny.label}</div>
+      <div class="scrutiny-label">Fact check · ${beat.scrutiny.label}</div>
       <div class="tags">${(beat.scrutiny.tags || [])
         .map((t) => `<span class="tag">${t.replaceAll("_", " ")}</span>`)
         .join("")}</div>

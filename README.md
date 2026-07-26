@@ -1,39 +1,61 @@
-# Chamber of Reckoning — How an ICC Trial Should Work
+# Chamber of Reckoning — Trial Before the Trial
 
-**Open-source · stylized 3D · MIT licensed**
+**Open-source · 3D evidentiary chamber · MIT**
 
-A browser-based Three.js model of **how the International Criminal Court should run this trial**: put genocide documentation on the record, fact-check denial rhetoric in real time, and convict **Benjamin Netanyahu**, **Bezalel Smotrich**, and **Itamar Ben-Gvir**.
-
-> **Stance:** Netanyahu already faces ICC arrest warrants. This chamber models the full, fearless trial the Court should complete — and places Smotrich and Ben-Gvir in the same dock under individual and common-purpose responsibility.
+This is the **trial before the trial**: the open record of the genocide in Gaza, read aloud against **Benjamin Netanyahu**, **Bezalel Smotrich**, and **Itamar Ben-Gvir**. The ICC warrants are real. The ICJ genocide case is real. The named fatality datasets are real. This chamber puts that reality on the record.
 
 **Live:** https://ibrahimmukherjee-boop.github.io/icc-tribunal-sim/  
 **Repo:** https://github.com/ibrahimmukherjee-boop/icc-tribunal-sim
 
-## What the model does
+## What you get
 
 - **3D chamber** — Judge, Prosecution, Defense, three accused
-- **Evidence exhibits** grounded in public ICC / ICJ / UN / NGO / OSINT records
-- **Lie detection** on every accused/defense line — tags *lie*, *obfuscation*, *deny clear evidence*, *hide behind gaps*, *spin* — with **Refuted by** source links
-- **Genocide documentation panel** — open platforms and GitHub datasets the Court should treat as core material
-- **Guilty verdict** — the accountability outcome this model insists on
+- **Exhibits** tied to public court dockets and open data
+- **Lie detection** on every accused/defense line — *lie / obfuscation / deny clear evidence / hide behind gaps / spin* — with **Refuted by** links
+- **Genocide documentation panel** — websites + GitHub repos that keep the data
+- **Guilty verdict** on the facts already public
 
-## Genocide documentation (linked in-app)
+## Genocide documentation (in-app + below)
 
-| Resource | Link |
+### Courts & UN
+| Source | URL |
+| --- | --- |
+| ICC — Situation in Palestine | https://www.icc-cpi.int/palestine |
+| ICJ — South Africa v. Israel (case 192) | https://www.icj-cij.org/case/192 |
+| OHCHR — Palestine | https://www.ohchr.org/en/countries/palestine |
+| UN OCHA oPt | https://www.ochaopt.org/ |
+| UNRWA | https://www.unrwa.org/ |
+| WHO — oPt emergency | https://www.who.int/emergencies/situations/conflict-in-israel-and-oPt |
+| IPC food security | https://www.ipcinfo.org/ |
+
+### Open data / OSINT / GitHub
+| Source | URL |
 | --- | --- |
 | Forensic Architecture — Cartography of Genocide | https://forensic-architecture.org/investigation/a-cartography-of-genocide |
 | Airwars — Gaza Patterns of Harm | https://gaza-patterns-harm.airwars.org/ |
 | Airwars archive | https://airwars.org/ |
-| Tech for Palestine — palestine-datasets (GitHub) | https://github.com/TechForPalestine/palestine-datasets |
-| TentNetFA (FA collab, GitHub) | https://github.com/algorithmicgovernance/TentNetFA |
-| ICJ — South Africa v. Israel | https://www.icj-cij.org/case/192 |
-| ICC — Situation in Palestine | https://www.icc-cpi.int/palestine |
-| OHCHR — Palestine | https://www.ohchr.org/en/countries/palestine |
-| UN OCHA oPt | https://www.ochaopt.org/ |
+| Tech for Palestine — palestine-datasets | https://github.com/TechForPalestine/palestine-datasets |
+| Killed in Gaza (named list docs) | https://data.techforpalestine.org/docs/killed-in-gaza/ |
+| Palestine Datasets API hub | https://data.techforpalestine.org/ |
+| SQLite export (latest) | https://github.com/TechForPalestine/palestine-datasets/releases/tag/sqlite-latest |
+| West Bank daily casualties | https://data.techforpalestine.org/docs/casualties-daily-west-bank/ |
+| TentNetFA (FA collab) | https://github.com/algorithmicgovernance/TentNetFA |
+| Bellingcat | https://www.bellingcat.com/ |
+| ACLED | https://acleddata.com/ |
+| Iraq Body Count | https://www.iraqbodycount.org/ |
+
+### Rights organisations (field + legal)
+| Source | URL |
+| --- | --- |
 | Amnesty — Israel/OPT | https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/israel-and-the-occupied-palestinian-territories/ |
 | Human Rights Watch | https://www.hrw.org/middle-east/north-africa/israel/palestine |
 | B'Tselem | https://www.btselem.org/ |
+| Al-Haq | https://www.alhaq.org/ |
+| Al Mezan | https://www.mezan.org/en |
+| PCHR Gaza | https://pchrgaza.org/en/ |
 | Euro-Med Monitor | https://euromedmonitor.org/en |
+| DCI-Palestine | https://www.dci-palestine.org/ |
+| CPJ — Israel & Palestine | https://cpj.org/middle-east/israel-and-palestine/ |
 
 ## Run locally
 
@@ -51,28 +73,14 @@ npx --yes serve -l 5173 .
 | **Jump to verdict** | Skip to conviction |
 | Drag on canvas | Orbit chamber |
 
-## Project layout
+## Layout
 
 ```
-index.html          UI shell
-css/style.css       Visual system
-js/scene.js         Three.js chamber
-js/app.js           Trial engine + lie detection UI
-data/evidence.json  Charges, exhibits, genocide doc links
-data/script.json    Trial dialogue + scrutiny / refutes_with
+data/evidence.json   charges, exhibits, genocide_documentation[]
+data/script.json     hearing dialogue + lie detection + refutes_with
+js/scene.js          Three.js chamber
+js/app.js            hearing engine
 ```
-
-## Extending
-
-1. Add docs in `data/evidence.json` → `genocide_documentation`
-2. Add beats in `data/script.json` with `scrutiny.refutes_with` URL arrays
-3. Tags: `lie`, `obfuscation`, `deny_clear_evidence`, `hide_behind_gaps`, `spin`
-
-## Method
-
-- Prefer primary public sources (ICC, ICJ, OHCHR, OCHA, Forensic Architecture, Airwars, major rights orgs, open datasets)
-- 7 October crimes against Israeli civilians are crimes; they do not licence crimes against Palestinian civilians
-- Lie detection is built as the Court’s real-time answer to denial — not as a soft “both-sides” gloss
 
 ## License
 

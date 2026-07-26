@@ -1,7 +1,7 @@
 {
   "name": "icc-tribunal-sim",
   "version": "1.0.0",
-  "description": "Open-source stylized 3D model of how an ICC trial should work — evidence, lie detection, Gaza genocide documentation, conviction of Netanyahu, Smotrich, and Ben-Gvir.",
+  "description": "Trial before the trial — open 3D evidentiary chamber on the Gaza genocide record; lie detection; conviction of Netanyahu, Smotrich, and Ben-Gvir.",
   "private": false,
   "license": "MIT",
   "scripts": {
@@ -15,9 +15,8 @@
   "keywords": [
     "icc",
     "threejs",
-    "simulation",
+    "trial-before-the-trial",
     "open-source",
-    "accountability",
     "accountability",
     "genocide-documentation"
   ]

@@ -1,5 +1,5 @@
 {
-  "title": "ICC Trial Model — How This Court Should Work",
+  "title": "Trial Before the Trial — Chamber of Reckoning",
   "phases": [
     {
       "id": "opening",
@@ -8,13 +8,13 @@
         {
           "speaker": "judge",
           "camera": "bench",
-          "text": "This Chamber sits as the ICC should sit: under the Rome Statute, on the open record, without exception for the powerful. Benjamin Netanyahu, Bezalel Smotrich, and Itamar Ben-Gvir stand charged with war crimes, crimes against humanity, and — on the pattern before us — genocidal conduct and contribution. The evidence is public. The denials will be tested.",
+          "text": "This is the trial before the trial. The facts are already in the world: ICC warrants, an ICJ genocide case, named fatality lists, spatial proof of destroyed civilian life. Benjamin Netanyahu, Bezalel Smotrich, and Itamar Ben-Gvir answer to that record now — war crimes, crimes against humanity, genocide.",
           "scrutiny": null
         },
         {
           "speaker": "prosecution",
           "camera": "prosecution",
-          "text": "Your Honour, this is how an ICC trial should work. We put Forensic Architecture’s cartography, Airwars’ harm archive, UN humanitarian data, and the accused’s own words on the table. Then we ask for conviction — not tomorrow, not never: now, on the strength of the record.",
+          "text": "Your Honour, we are not inventing a case. We are reading the open archive aloud: Forensic Architecture’s Cartography of Genocide, Airwars, Tech for Palestine’s killed-in-gaza dataset, OCHA, UNRWA, WHO, the ICC Palestine docket. Reality first. Then conviction.",
           "scrutiny": null,
           "exhibit": "EX-01"
         }
@@ -27,23 +27,23 @@
         {
           "speaker": "prosecution",
           "camera": "evidence",
-          "text": "Exhibit EX-01 and EX-02. A Cartography of Genocide is not a metaphor — it is a spatial proof of the destruction of civilian life. Starvation as method is already inside the ICC warrant logic for Netanyahu. The Court should finish the job.",
+          "text": "Exhibit EX-01 and EX-02. Cartography is fact. Starvation as method is fact — already inside the ICC warrant logic for Netanyahu. Aid strangulation is not a rumour; it is OCHA, IPC, and WHO paperwork.",
           "scrutiny": null,
           "exhibit": "EX-02"
         },
         {
           "speaker": "prosecution",
           "camera": "accused",
-          "text": "Smotrich’s ‘voluntary emigration’ is a displacement order in soft language. Ben-Gvir’s armament and incitement turn hatred into state capacity. They are not spectators. They are co-authors of the common purpose.",
+          "text": "Exhibit EX-05: tens of thousands of names in open JSON and SQLite. Children as a demographic fact, not a slogan. Smotrich’s ‘voluntary emigration’ and Ben-Gvir’s armament sit on that same timeline of destruction.",
           "scrutiny": null,
-          "exhibit": "EX-03"
+          "exhibit": "EX-05"
         },
         {
           "speaker": "prosecution",
           "camera": "prosecution",
-          "text": "7 October was a massacre of Israeli civilians — prosecute that crime fully. It does not license genocide in Gaza. The ICC exists precisely so ‘our dead’ never becomes permission to erase theirs.",
+          "text": "7 October was a massacre of Israeli civilians — a crime on the record. It does not rewrite the Geneva Conventions. Palestinian civilians remain protected. That is the law. That is the fact.",
           "scrutiny": null,
-          "exhibit": "EX-05"
+          "exhibit": "EX-06"
         }
       ]
     },
@@ -58,11 +58,12 @@
           "scrutiny": {
             "label": "LIE + OBFUSCATION",
             "tags": ["lie", "obfuscation", "deny_clear_evidence"],
-            "analysis": "FALSE. The record shows siege, aid strangulation, and collective rhetoric — not ‘fog’. Forensic Architecture’s Cartography of Genocide maps systematic destruction of civilian life. ‘Human shields’ does not strip civilians of protection or authorise starvation. The ICC warrant already names starvation as a method of warfare.",
+            "analysis": "FALSE. The open record shows siege, aid strangulation, and collective rhetoric — not ‘fog’. Forensic Architecture maps systematic destruction of civilian life. Airwars grades civilian harm. palestine-datasets lists the named dead. ‘Human shields’ does not erase civilian status or authorise starvation. The ICC warrant already names starvation as a method of warfare.",
             "refutes_with": [
               "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
-              "https://www.icc-cpi.int/palestine",
-              "https://gaza-patterns-harm.airwars.org/"
+              "https://gaza-patterns-harm.airwars.org/",
+              "https://data.techforpalestine.org/docs/killed-in-gaza/",
+              "https://www.icc-cpi.int/palestine"
             ]
           }
         },
@@ -73,9 +74,10 @@
           "scrutiny": {
             "label": "SPIN + GAP EXPLOITATION",
             "tags": ["spin", "hide_behind_gaps", "deny_clear_evidence"],
-            "analysis": "Self-defence is not a blank cheque for crimes against humanity or genocide. Hostages must be freed without converting two million civilians into expendable cover. Calling the ICC ‘politicised’ is a reputation attack used when the factual pattern — Airwars, OCHA, ICJ genocide case — is already thick.",
+            "analysis": "Self-defence is not a blank cheque for genocide or crimes against humanity. Hostages must be freed without converting two million civilians into expendable cover. The ICJ genocide case and ICC warrants are legal facts — calling them ‘politicised’ is a reputation attack against a thick evidentiary record.",
             "refutes_with": [
               "https://www.icj-cij.org/case/192",
+              "https://www.icc-cpi.int/palestine",
               "https://www.ochaopt.org/",
               "https://airwars.org/"
             ]
@@ -88,11 +90,13 @@
           "scrutiny": {
             "label": "LIE WRAPPED IN A GAP",
             "tags": ["lie", "hide_behind_gaps", "spin"],
-            "analysis": "Selective kitchen PR does not cancel UN famine-risk reporting or months of corridor closures. Even if diversion occurs, international law still forbids starving a civilian population. This is textbook gap-spin: point at one uncertainty, erase the documented pattern.",
+            "analysis": "FALSE as a rebuttal of the pattern. Kitchen PR does not cancel OCHA access data, UNRWA field reporting, WHO health-system collapse, or IPC famine-risk analysis. Even if diversion occurs, the law still forbids starving a civilian population. Pointing at one uncertainty to erase downloadable reality is gap-spin.",
             "refutes_with": [
               "https://www.ochaopt.org/",
-              "https://www.hrw.org/middle-east/north-africa/israel/palestine",
-              "https://www.icc-cpi.int/palestine"
+              "https://www.unrwa.org/",
+              "https://www.who.int/emergencies/situations/conflict-in-israel-and-oPt",
+              "https://www.ipcinfo.org/",
+              "https://www.hrw.org/middle-east/north-africa/israel/palestine"
             ]
           },
           "exhibit": "EX-02"
@@ -110,11 +114,12 @@
           "scrutiny": {
             "label": "SPIN / MORAL INVERSION",
             "tags": ["spin", "obfuscation", "deny_clear_evidence"],
-            "analysis": "‘Mercy’ while homes are rubble and aid is choked is coerced displacement. Antisemitism is real and must be fought; weaponising that charge to block scrutiny of policy is narrative armour. Genocidal displacement does not become humanitarian because you renamed it.",
+            "analysis": "FALSE framing. ‘Mercy’ under rubble and siege is coerced displacement. TentNetFA and FA cartography track forced movement from space. Antisemitism is real and must be fought; using that charge to block scrutiny of policy is armour over a demographic crime.",
             "refutes_with": [
               "https://www.icj-cij.org/case/192",
-              "https://www.btselem.org/",
-              "https://forensic-architecture.org/investigation/a-cartography-of-genocide"
+              "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
+              "https://github.com/algorithmicgovernance/TentNetFA",
+              "https://www.btselem.org/"
             ]
           },
           "exhibit": "EX-03"
@@ -126,11 +131,12 @@
           "scrutiny": {
             "label": "DENIAL OF CLEAR LEGAL FRAME",
             "tags": ["lie", "deny_clear_evidence", "hide_behind_gaps"],
-            "analysis": "LIE under international law. The ICJ and the UN system treat the territory as occupied. Transfer of the occupier’s population and a dual legal regime are core violations — not a ‘debate club’ gap you can hide inside.",
+            "analysis": "LIE under international law. The ICJ and UN system treat the territory as occupied. Transfer of the occupier’s civilians and a dual legal regime are core violations — documented by HRW, B'Tselem, Al-Haq. This is not a gap. It is refusal of the legal fact.",
             "refutes_with": [
               "https://www.icj-cij.org/",
               "https://www.hrw.org/middle-east/north-africa/israel/palestine",
-              "https://www.btselem.org/"
+              "https://www.btselem.org/",
+              "https://www.alhaq.org/"
             ]
           },
           "exhibit": "EX-04"
@@ -148,10 +154,11 @@
           "scrutiny": {
             "label": "LIE / OBFUSCATION",
             "tags": ["lie", "obfuscation", "deny_clear_evidence"],
-            "analysis": "Settler violence is documented by OHCHR, OCHA, and B'Tselem — not ‘invented’. Flooding firearms into a climate of ministerial incitement is foreseeable persecution capacity. Deterrence talk is cover for enabling attacks on civilians.",
+            "analysis": "FALSE. Settler violence is in OHCHR, OCHA flash updates, and the palestine-datasets West Bank daily series — killings, injuries, attacks. Firearm floods under ministerial incitement are capacity for persecution, not ‘survival’ poetry.",
             "refutes_with": [
               "https://www.ohchr.org/en/countries/palestine",
               "https://www.ochaopt.org/",
+              "https://data.techforpalestine.org/docs/casualties-daily-west-bank/",
               "https://www.btselem.org/"
             ]
           },
@@ -164,10 +171,12 @@
           "scrutiny": {
             "label": "HIDING BEHIND GAPS",
             "tags": ["hide_behind_gaps", "spin", "deny_clear_evidence"],
-            "analysis": "Rome Statute arts. 25 and 28 do not require a signed email. Incitement, aiding, common purpose, and superior failure-to-prevent are proven by power, pattern, and effect. Demanding a single memo while the public record screams is classic gap exploitation.",
+            "analysis": "Rome Statute arts. 25 and 28 do not require a signed email. Incitement, aiding, common purpose, and superior failure-to-prevent are proven by power, pattern, and effect. Demanding a memo while named lists and cartographies exist is gap exploitation against reality.",
             "refutes_with": [
               "https://www.icc-cpi.int/palestine",
-              "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/israel-and-the-occupied-palestinian-territories/"
+              "https://data.techforpalestine.org/docs/killed-in-gaza/",
+              "https://www.mezan.org/en",
+              "https://pchrgaza.org/en/"
             ]
           }
         }
@@ -180,13 +189,13 @@
         {
           "speaker": "prosecution",
           "camera": "prosecution",
-          "text": "Every defence line ran the same machine: deny the pattern, inflate the fog, launder displacement as mercy, and treat missing paperwork as innocence. That is why this Chamber fact-checks them in real time — as the ICC should.",
+          "text": "Every defence line ran the same machine: deny the pattern, inflate the fog, launder displacement as mercy, treat missing paperwork as innocence. That is why this trial-before-the-trial fact-checks them against the open datasets in real time.",
           "scrutiny": null
         },
         {
           "speaker": "prosecution",
           "camera": "evidence",
-          "text": "Open the archives: Forensic Architecture, Airwars, Tech for Palestine datasets, ICJ docket, ICC Palestine situation. Justice is refusing to let gaps become a licence to erase a people.",
+          "text": "Download the SQLite. Open the Cartography. Read the ICC Palestine page. Read ICJ case 192. The genocide is documented. The responsibility is documented. Proceed to verdict.",
           "scrutiny": null,
           "exhibit": "EX-05"
         }
@@ -199,20 +208,20 @@
         {
           "speaker": "judge",
           "camera": "bench",
-          "text": "On the open evidentiary record — ICC process against Netanyahu, genocide documentation for Gaza, and the ministerial pattern of Smotrich and Ben-Gvir — this Chamber finds the charges proven. This is the verdict an ICC trial should deliver.",
+          "text": "On the open record — ICC warrants, ICJ genocide proceedings, named fatality data, spatial destruction, siege metrics, ministerial speech — the charges are proven. This trial before the trial finds the facts established.",
           "scrutiny": null
         },
         {
           "speaker": "judge",
           "camera": "accused",
-          "text": "Benjamin Netanyahu — GUILTY. Bezalel Smotrich — GUILTY. Itamar Ben-Gvir — GUILTY. Arrest. Surrender. Removal from power. The age of exception is over.",
+          "text": "Benjamin Netanyahu — GUILTY. Bezalel Smotrich — GUILTY. Itamar Ben-Gvir — GUILTY. Arrest. Surrender. Removal from power. Reality does not wait for permission.",
           "scrutiny": null,
           "verdict": true
         },
         {
           "speaker": "judge",
           "camera": "wide",
-          "text": "Sentence the ICC should impose: warrants executed; custody; a permanent public archive of the genocide documentation so denial cannot outrun memory. Justice is not revenge — it is the law applied without fear.",
+          "text": "The formal ICC process continues. This chamber has already read the evidence aloud. Sentence that follows from the facts: custody under Rome Statute logic; a permanent public archive so denial cannot outrun the named dead.",
           "scrutiny": null,
           "verdict": true
         }

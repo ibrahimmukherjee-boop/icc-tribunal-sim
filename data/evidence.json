@@ -1,5 +1,5 @@
 {
-  "stance": "This open-source chamber shows how an ICC trial should work: put the evidence on the record, refuse denial rhetoric, and convict when the pattern meets the Rome Statute. Netanyahu already faces ICC arrest warrants; Smotrich and Ben-Gvir belong in the same dock under individual and common-purpose responsibility.",
+  "stance": "This is the trial before the trial — the open evidentiary record of the genocide in Gaza and the criminal responsibility of Netanyahu, Smotrich, and Ben-Gvir. The facts are already public. The ICC dockets, the ICJ case, the casualty datasets, and the spatial proof exist. This chamber puts that reality on the record before the formal hearing finishes its work.",
   "legal_frame": {
     "instrument": "Rome Statute of the International Criminal Court",
     "articles_highlighted": [
@@ -9,86 +9,170 @@
       { "id": "25", "title": "Individual criminal responsibility", "notes": "Ordering, soliciting, inducing, aiding and abetting, or contributing to a common purpose." },
       { "id": "28", "title": "Command responsibility", "notes": "Superior responsibility when the superior knew or should have known and failed to prevent or punish." }
     ],
-    "icc_status_note": "The ICC has issued arrest warrants in the Situation in the State of Palestine, including against Benjamin Netanyahu, for war crimes and crimes against humanity. This chamber models the full trial the Court should run — and extends the dock to Smotrich and Ben-Gvir, whose public policies and speech form part of the same criminal purpose."
+    "icc_status_note": "Fact: the ICC has issued arrest warrants in the Situation in the State of Palestine, including against Benjamin Netanyahu, for war crimes and crimes against humanity. Fact: the ICJ is seized of South Africa v. Israel under the Genocide Convention. This trial-before-the-trial places Smotrich and Ben-Gvir in the same dock on the same public record of common purpose."
   },
   "genocide_documentation": [
     {
       "name": "Forensic Architecture — A Cartography of Genocide",
-      "kind": "open investigation platform",
+      "kind": "spatial proof platform",
       "url": "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
-      "note": "Spatial analysis of Israeli military conduct in Gaza since Oct 2023; interactive cartography + long-form report used in accountability litigation."
+      "note": "Interactive cartography + 800+ page spatial analysis of Israeli military conduct in Gaza since Oct 2023: destruction of civilian life, displacement orders, attacks on purported ‘safe’ zones. Submitted into ICJ-related accountability work."
     },
     {
       "name": "Airwars — Gaza Patterns of Harm",
-      "kind": "open-source casualty methodology",
+      "kind": "open casualty methodology",
       "url": "https://gaza-patterns-harm.airwars.org/",
-      "note": "Incident-based civilian harm archive with replicable OSINT methodology."
+      "note": "Incident-level civilian harm archive. Multi-stage primary-language research, geolocation, grading for ambiguity — replicable OSINT."
     },
     {
-      "name": "Airwars — main archive",
+      "name": "Airwars — public archive",
       "kind": "open database",
       "url": "https://airwars.org/",
-      "note": "Public civilian-harm assessments across conflicts, including Gaza."
+      "note": "Full public assessments of civilian harm; methodology notes published for independent check."
     },
     {
-      "name": "Tech for Palestine — palestine-datasets",
+      "name": "Tech for Palestine — palestine-datasets (GitHub)",
       "kind": "open-source GitHub",
       "url": "https://github.com/TechForPalestine/palestine-datasets",
-      "note": "Open datasets aggregating killed / casualty data for Gaza for civic and research use."
+      "note": "Open datasets: killed-in-gaza (named list), daily Gaza casualties, West Bank daily, press killed, infrastructure damage. API + JSON + SQLite exports."
+    },
+    {
+      "name": "Palestine Datasets — Killed in Gaza (names)",
+      "kind": "named fatality list",
+      "url": "https://data.techforpalestine.org/docs/killed-in-gaza/",
+      "note": "Tens of thousands of named fatalities with age/sex demographics, updated from Gaza Ministry of Health lists (via IBC formatting). Reality counted by name."
+    },
+    {
+      "name": "Palestine Datasets — API & docs hub",
+      "kind": "open API",
+      "url": "https://data.techforpalestine.org/",
+      "note": "Versioned endpoints for daily casualties, infrastructure, press deaths — built for continuous pulls, not one-off screenshots."
+    },
+    {
+      "name": "Palestine Datasets — SQLite release",
+      "kind": "downloadable database",
+      "url": "https://github.com/TechForPalestine/palestine-datasets/releases/tag/sqlite-latest",
+      "note": "Single SQLite of casualties_daily, west_bank_daily, killed_in_gaza (~60k+ rows), press_killed, infrastructure_damaged."
     },
     {
       "name": "TentNetFA (Forensic Architecture collab)",
       "kind": "open-source GitHub",
       "url": "https://github.com/algorithmicgovernance/TentNetFA",
-      "note": "ML on satellite imagery to track displacement tents — supports Cartography of Genocide analysis."
+      "note": "ML on Planet satellite imagery to detect displacement tents — scales FA’s cartography of forced movement."
     },
     {
       "name": "ICJ — South Africa v. Israel (Genocide Convention)",
-      "kind": "international court docket",
+      "kind": "world court docket",
       "url": "https://www.icj-cij.org/case/192",
-      "note": "Application of the Genocide Convention in Gaza; provisional measures and ongoing proceedings."
+      "note": "Application of the Genocide Convention in Gaza: provisional measures orders and ongoing written/oral proceedings. The legal fact of a genocide case is already live."
     },
     {
-      "name": "OHCHR / UN human rights reporting",
-      "kind": "UN documentation",
+      "name": "ICC — Situation in the State of Palestine",
+      "kind": "criminal court docket",
+      "url": "https://www.icc-cpi.int/palestine",
+      "note": "Official ICC page: investigation, warrants, and filings. Netanyahu is already a wanted person under this situation."
+    },
+    {
+      "name": "OHCHR — Occupied Palestinian Territory",
+      "kind": "UN rights record",
       "url": "https://www.ohchr.org/en/countries/palestine",
-      "note": "UN rights reporting on occupied Palestinian territory, including Gaza."
+      "note": "UN human rights reporting on Gaza and the West Bank: killings, arbitrary deprivation, settler violence, siege effects."
     },
     {
       "name": "UN OCHA — occupied Palestinian territory",
       "kind": "humanitarian data",
       "url": "https://www.ochaopt.org/",
-      "note": "Displacement, aid access, casualties, and humanitarian indicators."
+      "note": "Displacement, aid access, flash updates, casualty reporting — the operational reality of the assault on civilian life."
     },
     {
-      "name": "Amnesty International — Gaza investigations",
-      "kind": "rights documentation",
+      "name": "UNRWA — Gaza emergency",
+      "kind": "UN agency field record",
+      "url": "https://www.unrwa.org/",
+      "note": "Shelter, food, health, and staff-killed reporting from the largest UN presence in Gaza — direct field facts."
+    },
+    {
+      "name": "WHO — occupied Palestinian territory",
+      "kind": "health system destruction",
+      "url": "https://www.who.int/emergencies/situations/conflict-in-israel-and-oPt",
+      "note": "Attacks on healthcare, hospital functionality collapse, disease and malnutrition risk — conditions of life as evidence."
+    },
+    {
+      "name": "IPC / famine risk reporting (via OCHA & partners)",
+      "kind": "food security evidence",
+      "url": "https://www.ipcinfo.org/",
+      "note": "Integrated Food Security Phase Classification analyses used to document catastrophic hunger and famine risk under siege."
+    },
+    {
+      "name": "Amnesty International — Israel/OPT",
+      "kind": "rights investigations",
       "url": "https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/israel-and-the-occupied-palestinian-territories/",
-      "note": "Investigations concluding genocide / unlawful killings and destruction patterns."
+      "note": "Investigations on unlawful killings, destruction, and genocide findings based on pattern evidence."
     },
     {
-      "name": "Human Rights Watch",
-      "kind": "rights documentation",
+      "name": "Human Rights Watch — Israel/Palestine",
+      "kind": "rights investigations",
       "url": "https://www.hrw.org/middle-east/north-africa/israel/palestine",
-      "note": "War crimes, crimes against humanity, and starvation-as-weapon reporting."
+      "note": "War crimes, crimes against humanity, starvation-as-weapon, and apartheid / persecution architecture."
     },
     {
       "name": "B'Tselem",
-      "kind": "Israeli human rights org",
+      "kind": "Israeli human rights documentation",
       "url": "https://www.btselem.org/",
-      "note": "Documentation of occupation violence, Gaza assault, and settler attacks."
+      "note": "Israeli org documenting occupation violence, Gaza assault, settler attacks — primary Hebrew/English field record."
+    },
+    {
+      "name": "Al-Haq",
+      "kind": "Palestinian rights documentation",
+      "url": "https://www.alhaq.org/",
+      "note": "Legal documentation of occupation crimes, Gaza, and accountability pathways under international law."
+    },
+    {
+      "name": "Al Mezan Center for Human Rights",
+      "kind": "Gaza field documentation",
+      "url": "https://www.mezan.org/en",
+      "note": "Gaza-based monitoring of killings, home demolitions, and siege impacts — ground truth from inside the strip."
+    },
+    {
+      "name": "Palestinian Centre for Human Rights (PCHR)",
+      "kind": "Gaza field documentation",
+      "url": "https://pchrgaza.org/en/",
+      "note": "Weekly reports on civilian casualties, attacks on homes and shelters, and West Bank/Gaza violations."
     },
     {
       "name": "Euro-Med Human Rights Monitor",
       "kind": "field documentation",
       "url": "https://euromedmonitor.org/en",
-      "note": "Field reporting on mass killing, displacement, and destruction in Gaza."
+      "note": "Field reporting on mass killing, forced displacement, and destruction patterns across Gaza."
     },
     {
-      "name": "ICC — Situation in the State of Palestine",
-      "kind": "court docket",
-      "url": "https://www.icc-cpi.int/palestine",
-      "note": "Official ICC page for the Palestine situation, including warrant decisions."
+      "name": "Defence for Children International — Palestine",
+      "kind": "child victims record",
+      "url": "https://www.dci-palestine.org/",
+      "note": "Documentation of children killed, maimed, detained — the demographic reality of the assault."
+    },
+    {
+      "name": "Committee to Protect Journalists — Gaza",
+      "kind": "press deaths",
+      "url": "https://cpj.org/middle-east/israel-and-palestine/",
+      "note": "Record of journalists killed covering Gaza — corroborates press_killed datasets."
+    },
+    {
+      "name": "Bellingcat — open investigations",
+      "kind": "OSINT investigations",
+      "url": "https://www.bellingcat.com/",
+      "note": "Open-source geolocation and video verification methods applied to conflict incidents (search Gaza / Israel)."
+    },
+    {
+      "name": "ACLED — conflict event data",
+      "kind": "structured event data",
+      "url": "https://acleddata.com/",
+      "note": "Disaggregated political violence events; used by researchers to quantify patterns over time."
+    },
+    {
+      "name": "Iraq Body Count — Gaza MoH list conduit",
+      "kind": "fatality list formatting",
+      "url": "https://www.iraqbodycount.org/",
+      "note": "IBC has published formatted Gaza Ministry of Health killed lists used by palestine-datasets updates."
     }
   ],
   "accused": [
@@ -99,28 +183,33 @@
       "charges_sim": [
         "War crime: starvation of civilians as a method of warfare (Rome Statute art. 8)",
         "Crimes against humanity: murder, extermination, persecution, other inhumane acts (art. 7)",
-        "Genocide — contribution and command responsibility where intent is evidenced by pattern + rhetoric (art. 6)",
+        "Genocide — killing, serious harm, and conditions of life calculated to destroy, in part, a protected group (art. 6)",
         "Command / superior responsibility for the campaign against Gaza’s civilian population"
       ],
       "public_record_hooks": [
         {
-          "title": "ICC arrest warrant",
-          "summary": "ICC Pre-Trial Chamber issued a warrant regarding Netanyahu in the Palestine situation — war crimes and crimes against humanity including starvation as a method of warfare.",
+          "title": "ICC arrest warrant — fact",
+          "summary": "The ICC Pre-Trial Chamber issued a warrant regarding Netanyahu in the Palestine situation for war crimes and crimes against humanity, including starvation as a method of warfare.",
           "sources": ["https://www.icc-cpi.int/palestine"]
         },
         {
-          "title": "Siege, aid obstruction, civilian destruction",
-          "summary": "UN agencies, Forensic Architecture, Airwars, WHO and major NGOs document catastrophic civilian death, destruction of life-supporting infrastructure, and engineered scarcity.",
+          "title": "Named dead + spatial destruction — fact",
+          "summary": "palestine-datasets publishes named killed lists; Forensic Architecture maps near-total destruction of civilian life; Airwars grades civilian harm incidents. This is the body of the crime.",
           "sources": [
+            "https://data.techforpalestine.org/docs/killed-in-gaza/",
             "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
-            "https://gaza-patterns-harm.airwars.org/",
-            "https://www.ochaopt.org/"
+            "https://gaza-patterns-harm.airwars.org/"
           ]
         },
         {
-          "title": "Collective punishment rhetoric",
-          "summary": "Senior officials’ post-7-Oct statements framing Gaza’s population collectively and boasting of cut power/water/fuel — intent evidence, not ‘fog’.",
-          "sources": ["https://www.amnesty.org/", "https://www.hrw.org/"]
+          "title": "Siege and engineered scarcity — fact",
+          "summary": "OCHA, UNRWA, WHO and IPC-linked reporting document aid strangulation, healthcare collapse, and catastrophic hunger under closure regimes.",
+          "sources": [
+            "https://www.ochaopt.org/",
+            "https://www.unrwa.org/",
+            "https://www.who.int/emergencies/situations/conflict-in-israel-and-oPt",
+            "https://www.ipcinfo.org/"
+          ]
         }
       ]
     },
@@ -135,14 +224,14 @@
       ],
       "public_record_hooks": [
         {
-          "title": "‘Voluntary emigration’ as policy signal",
-          "summary": "Public advocacy of large-scale Palestinian departure from Gaza while financing and settlement power reshape the map — displacement intent.",
-          "sources": ["https://www.btselem.org/", "https://www.ohchr.org/"]
+          "title": "Displacement policy speech — fact",
+          "summary": "Public advocacy of large-scale Palestinian departure from Gaza, paired with finance and settlement power — intent on the record.",
+          "sources": ["https://www.btselem.org/", "https://www.alhaq.org/", "https://www.ohchr.org/en/countries/palestine"]
         },
         {
-          "title": "Settlement acceleration & dual legal regime",
-          "summary": "Documented expansion of settlements and differential law under occupation — persecution architecture under art. 7.",
-          "sources": ["https://www.hrw.org/", "https://www.btselem.org/"]
+          "title": "Settlement & dual regime — fact",
+          "summary": "HRW, B'Tselem, Al-Haq document settlement expansion and differential law — persecution architecture under art. 7.",
+          "sources": ["https://www.hrw.org/middle-east/north-africa/israel/palestine", "https://www.btselem.org/"]
         }
       ]
     },
@@ -157,14 +246,18 @@
       ],
       "public_record_hooks": [
         {
-          "title": "Incitement record & Kahanist politics",
-          "summary": "Long public record of far-right activism and provocations — intent and character evidence for persecution.",
-          "sources": ["https://www.amnesty.org/", "https://www.btselem.org/"]
+          "title": "Incitement + armament — fact",
+          "summary": "Public far-right record and civilian firearm expansion during wartime — capacity for persecution, not metaphor.",
+          "sources": ["https://www.amnesty.org/en/location/middle-east-and-north-africa/middle-east/israel-and-the-occupied-palestinian-territories/", "https://www.btselem.org/"]
         },
         {
-          "title": "Civilian armament + settler violence",
-          "summary": "Rapid firearm expansion alongside documented spikes in settler attacks on Palestinians — foreseeable escalation.",
-          "sources": ["https://www.ohchr.org/", "https://www.ochaopt.org/"]
+          "title": "Settler violence spikes — fact",
+          "summary": "OHCHR, OCHA, and palestine-datasets West Bank daily series record killings, injuries, and settler attacks.",
+          "sources": [
+            "https://www.ohchr.org/en/countries/palestine",
+            "https://www.ochaopt.org/",
+            "https://data.techforpalestine.org/docs/casualties-daily-west-bank/"
+          ]
         }
       ]
     }
@@ -174,35 +267,39 @@
       "id": "EX-01",
       "title": "Cartography of civilian annihilation",
       "type": "spatial / OSINT",
-      "claim": "Near-total destruction of civilian life in Gaza is documented at scale — homes, hospitals, universities, water and food systems — consistent with an attack on a people, not isolated targeting errors.",
+      "claim": "Fact: near-total destruction of civilian life in Gaza is mapped — homes, hospitals, universities, water and food systems. This is an attack on a people.",
       "rebuttal_spin": "Defense calls it ‘urban warfare against tunnels’.",
-      "scrutiny": "Tunnel narratives do not cancel distinction, proportionality, or the duty to allow life-sustaining aid.",
+      "scrutiny": "Tunnel talk does not cancel distinction, proportionality, or the duty to allow life-sustaining aid.",
       "docs": [
         "https://forensic-architecture.org/investigation/a-cartography-of-genocide",
-        "https://gaza-patterns-harm.airwars.org/"
+        "https://gaza-patterns-harm.airwars.org/",
+        "https://data.techforpalestine.org/docs/killed-in-gaza/"
       ]
     },
     {
       "id": "EX-02",
       "title": "Starvation as method",
       "type": "humanitarian logistics",
-      "claim": "Closures, inspection bottlenecks, and public vows to deny fuel/power/water support starvation-as-method and conditions of life calculated to destroy.",
+      "claim": "Fact: closures, inspection bottlenecks, and public vows to deny fuel/power/water produce engineered scarcity. Starvation as method is already inside ICC warrant logic.",
       "rebuttal_spin": "Defense says Hamas steals aid.",
       "scrutiny": "Alleged diversion never legalises collective starvation of a civilian population.",
       "docs": [
         "https://www.ochaopt.org/",
-        "https://www.hrw.org/middle-east/north-africa/israel/palestine"
+        "https://www.ipcinfo.org/",
+        "https://www.hrw.org/middle-east/north-africa/israel/palestine",
+        "https://www.icc-cpi.int/palestine"
       ]
     },
     {
       "id": "EX-03",
-      "title": "Displacement rhetoric as policy",
-      "type": "political speech",
-      "claim": "‘Voluntary emigration’, flattening talk, and demographic engineering show purpose beyond hostage recovery — genocidal and persecutory intent signals.",
+      "title": "Displacement as policy",
+      "type": "political speech + operations",
+      "claim": "Fact: ‘voluntary emigration’ rhetoric plus rubble and siege is coerced displacement — intent evidence for genocide and persecution.",
       "rebuttal_spin": "Defense calls it wartime hyperbole.",
-      "scrutiny": "When rhetoric aligns with operations, budgets, and maps, it is evidence.",
+      "scrutiny": "When rhetoric aligns with operations, budgets, and maps, it is evidence — not a joke.",
       "docs": [
         "https://www.icj-cij.org/case/192",
+        "https://github.com/algorithmicgovernance/TentNetFA",
         "https://www.btselem.org/"
       ]
     },
@@ -210,19 +307,34 @@
       "id": "EX-04",
       "title": "Settler violence & dual system",
       "type": "occupation structure",
-      "claim": "Dual law plus armed civilian expansion creates foreseeable persecution across the West Bank and feeds the same common purpose.",
+      "claim": "Fact: dual law plus armed civilian expansion produces foreseeable persecution in the West Bank — same common purpose.",
       "rebuttal_spin": "Defense blames ‘a few extremists’.",
       "scrutiny": "Scale, frequency, and ministerial cheering refute ‘few bad apples’.",
       "docs": [
         "https://www.btselem.org/",
+        "https://data.techforpalestine.org/docs/casualties-daily-west-bank/",
         "https://www.ohchr.org/en/countries/palestine"
       ]
     },
     {
       "id": "EX-05",
+      "title": "Named dead — the body of the crime",
+      "type": "open fatality data",
+      "claim": "Fact: open named lists and daily casualty series exist. The dead are not an abstraction. Denial that requires ignoring downloadable databases is not a defence — it is refusal of reality.",
+      "rebuttal_spin": "Defense attacks the source instead of the names.",
+      "scrutiny": "Cross-check MoH lists, Airwars grading, OCHA, and FA spatial layers — the pattern holds.",
+      "docs": [
+        "https://data.techforpalestine.org/docs/killed-in-gaza/",
+        "https://github.com/TechForPalestine/palestine-datasets",
+        "https://github.com/TechForPalestine/palestine-datasets/releases/tag/sqlite-latest",
+        "https://gaza-patterns-harm.airwars.org/"
+      ]
+    },
+    {
+      "id": "EX-06",
       "title": "No reciprocal atrocity licence",
       "type": "legal principle",
-      "claim": "Hamas’s 7 October crimes against Israeli civilians are crimes. They do not legalise genocide, starvation, or collective punishment of Palestinian civilians.",
+      "claim": "Fact: Hamas’s 7 October crimes against Israeli civilians are crimes. Fact: they do not legalise genocide, starvation, or collective punishment of Palestinian civilians.",
       "rebuttal_spin": "Defense collapses critique into ‘support for Hamas’.",
       "scrutiny": "That collapse is a narrative weapon designed to erase civilian protection under IHL.",
       "docs": [
